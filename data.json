@@ -4,6 +4,13 @@
     "City": "N/A",
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
+    "Timestamp (EST)": "2024-06-28T21:17:01Z"
+  },
+  {
+    "Zip code": "N/A",
+    "City": "N/A",
+    "ChapterLeaderName": "N/A",
+    "ChapterName": "N/A",
     "Timestamp (EST)": "2024-09-01T15:45:07Z"
   },
   {
@@ -12,41 +19,6 @@
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
     "Timestamp (EST)": "2024-06-28T02:28:23Z"
-  },
-  {
-    "Zip code": "48221",
-    "City": "Detroit",
-    "ChapterLeaderName": "Aiden",
-    "ChapterName": "Wayne County High School Democrats",
-    "Timestamp (EST)": "2024-06-28T20:27:09Z"
-  },
-  {
-    "Zip code": "48302",
-    "City": "Bloomfield Hills",
-    "ChapterLeaderName": "Rishiv Ramesh",
-    "ChapterName": "Bloomfield-Troy Chapter",
-    "Timestamp (EST)": "2024-09-02T17:06:26Z"
-  },
-  {
-    "Zip code": "59801",
-    "City": "Missoula",
-    "ChapterLeaderName": "Eli Steinberg",
-    "ChapterName": "High School Democrats of Sentinel",
-    "Timestamp (EST)": "2024-08-15T16:11:42Z"
-  },
-  {
-    "Zip code": "N/A",
-    "City": "N/A",
-    "ChapterLeaderName": "N/A",
-    "ChapterName": "N/A",
-    "Timestamp (EST)": "2024-06-28T21:21:47Z"
-  },
-  {
-    "Zip code": "N/A",
-    "City": "N/A",
-    "ChapterLeaderName": "N/A",
-    "ChapterName": "N/A",
-    "Timestamp (EST)": "2024-06-28T21:17:01Z"
   },
   {
     "Zip code": "N/A",
@@ -60,14 +32,42 @@
     "City": "N/A",
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
-    "Timestamp (EST)": "2024-09-08T23:21:24Z"
+    "Timestamp (EST)": "2024-06-28T21:21:47Z"
   },
   {
     "Zip code": "N/A",
     "City": "N/A",
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
-    "Timestamp (EST)": "2024-07-07T05:44:37Z"
+    "Timestamp (EST)": "2024-09-08T23:21:24Z"
+  },
+  {
+    "Zip code": "48302",
+    "City": "Bloomfield Hills",
+    "ChapterLeaderName": "Rishiv Ramesh",
+    "ChapterName": "Bloomfield-Troy Chapter",
+    "Timestamp (EST)": "2024-09-02T17:06:26Z"
+  },
+  {
+    "Zip code": "48221",
+    "City": "Detroit",
+    "ChapterLeaderName": "Aiden",
+    "ChapterName": "Wayne County High School Democrats",
+    "Timestamp (EST)": "2024-06-28T20:27:09Z"
+  },
+  {
+    "Zip code": "59801",
+    "City": "Missoula",
+    "ChapterLeaderName": "Eli Steinberg",
+    "ChapterName": "High School Democrats of Sentinel",
+    "Timestamp (EST)": "2024-08-15T16:11:42Z"
+  },
+  {
+    "Zip code": "N/A",
+    "City": "N/A",
+    "ChapterLeaderName": "N/A",
+    "ChapterName": "N/A",
+    "Timestamp (EST)": "2024-07-02T18:06:17Z"
   },
   {
     "Zip code": "94566",
@@ -81,7 +81,7 @@
     "City": "N/A",
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
-    "Timestamp (EST)": "2024-07-02T18:06:17Z"
+    "Timestamp (EST)": "2024-07-07T05:44:37Z"
   },
   {
     "Zip code": "94539",
@@ -89,6 +89,13 @@
     "ChapterLeaderName": "Gavia Grewal",
     "ChapterName": "East Bay High School Democrats",
     "Timestamp (EST)": "2024-07-08T04:48:22Z"
+  },
+  {
+    "Zip code": "70065",
+    "City": "Kenner",
+    "ChapterLeaderName": "Neal Tandon",
+    "ChapterName": "Haynes Academy",
+    "Timestamp (EST)": "2024-07-14T20:41:05Z"
   },
   {
     "Zip code": "17033",
@@ -103,13 +110,6 @@
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
     "Timestamp (EST)": "2024-07-21T17:18:39Z"
-  },
-  {
-    "Zip code": "70065",
-    "City": "Kenner",
-    "ChapterLeaderName": "Neal Tandon",
-    "ChapterName": "Haynes Academy",
-    "Timestamp (EST)": "2024-07-14T20:41:05Z"
   },
   {
     "Zip code": "N/A",
@@ -144,7 +144,7 @@
     "City": "N/A",
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
-    "Timestamp (EST)": "2024-07-26T18:08:51Z"
+    "Timestamp (EST)": "2024-07-28T14:53:09Z"
   },
   {
     "Zip code": "37215",
@@ -158,7 +158,7 @@
     "City": "N/A",
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
-    "Timestamp (EST)": "2024-07-28T14:53:09Z"
+    "Timestamp (EST)": "2024-07-26T18:08:51Z"
   },
   {
     "Zip code": "N/A",
@@ -175,11 +175,25 @@
     "Timestamp (EST)": "2024-09-01T14:20:59Z"
   },
   {
+    "Zip code": "N/A",
+    "City": "N/A",
+    "ChapterLeaderName": "N/A",
+    "ChapterName": "N/A",
+    "Timestamp (EST)": "2024-07-29T22:10:04Z"
+  },
+  {
     "Zip code": "28269",
     "City": "Charlotte",
     "ChapterLeaderName": "Eshan Korat",
     "ChapterName": "Cabarrus County High School Democrats of America",
     "Timestamp (EST)": "2024-07-29T03:36:45Z"
+  },
+  {
+    "Zip code": "N/A",
+    "City": "N/A",
+    "ChapterLeaderName": "N/A",
+    "ChapterName": "N/A",
+    "Timestamp (EST)": "2024-09-03T12:11:02Z"
   },
   {
     "Zip code": "95133",
@@ -193,14 +207,7 @@
     "City": "N/A",
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
-    "Timestamp (EST)": "2024-07-29T22:10:04Z"
-  },
-  {
-    "Zip code": "N/A",
-    "City": "N/A",
-    "ChapterLeaderName": "N/A",
-    "ChapterName": "N/A",
-    "Timestamp (EST)": "2024-09-03T12:11:02Z"
+    "Timestamp (EST)": "2024-07-30T23:22:54Z"
   },
   {
     "Zip code": "10522",
@@ -210,11 +217,11 @@
     "Timestamp (EST)": "2024-08-25T13:13:04Z"
   },
   {
-    "Zip code": "N/A",
-    "City": "N/A",
-    "ChapterLeaderName": "N/A",
-    "ChapterName": "N/A",
-    "Timestamp (EST)": "2024-07-30T23:22:54Z"
+    "Zip code": "46804",
+    "City": "Fort Wayne",
+    "ChapterLeaderName": "Malek Kamal",
+    "ChapterName": "Homestead High School's Young Progressives Club",
+    "Timestamp (EST)": "2024-08-02T16:48:03Z"
   },
   {
     "Zip code": "73120",
@@ -224,11 +231,11 @@
     "Timestamp (EST)": "2024-08-02T01:18:38Z"
   },
   {
-    "Zip code": "46804",
-    "City": "Fort Wayne",
-    "ChapterLeaderName": "Malek Kamal",
-    "ChapterName": "Homestead High School's Young Progressives Club",
-    "Timestamp (EST)": "2024-08-02T16:48:03Z"
+    "Zip code": "95765",
+    "City": "Rocklin",
+    "ChapterLeaderName": "Sean Colaljo",
+    "ChapterName": "Whitney High School Democrats",
+    "Timestamp (EST)": "2024-08-02T10:45:49Z"
   },
   {
     "Zip code": "N/A",
@@ -236,13 +243,6 @@
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
     "Timestamp (EST)": "2024-08-02T23:07:20Z"
-  },
-  {
-    "Zip code": "95765",
-    "City": "Rocklin",
-    "ChapterLeaderName": "Sean Colaljo",
-    "ChapterName": "Whitney High School Democrats",
-    "Timestamp (EST)": "2024-08-02T10:45:49Z"
   },
   {
     "Zip code": "N/A",
@@ -287,20 +287,6 @@
     "Timestamp (EST)": "2024-08-19T02:49:34Z"
   },
   {
-    "Zip code": "19460",
-    "City": "Phoenixville",
-    "ChapterLeaderName": "Gabriel Rossi Gross",
-    "ChapterName": "Gender and Sexuality Alliance",
-    "Timestamp (EST)": "2024-08-19T23:14:56Z"
-  },
-  {
-    "Zip code": "N/A",
-    "City": "N/A",
-    "ChapterLeaderName": "N/A",
-    "ChapterName": "N/A",
-    "Timestamp (EST)": "2024-08-22T08:07:33Z"
-  },
-  {
     "Zip code": "07039-4706",
     "City": "Livingston",
     "ChapterLeaderName": "Saanvi Kulkarni",
@@ -308,11 +294,11 @@
     "Timestamp (EST)": "2024-10-03T03:14:36Z"
   },
   {
-    "Zip code": "N/A",
-    "City": "N/A",
-    "ChapterLeaderName": "N/A",
-    "ChapterName": "N/A",
-    "Timestamp (EST)": "2024-08-23T04:09:17Z"
+    "Zip code": "19460",
+    "City": "Phoenixville",
+    "ChapterLeaderName": "Gabriel Rossi Gross",
+    "ChapterName": "Gender and Sexuality Alliance",
+    "Timestamp (EST)": "2024-08-19T23:14:56Z"
   },
   {
     "Zip code": "N/A",
@@ -326,14 +312,21 @@
     "City": "N/A",
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
-    "Timestamp (EST)": "2024-08-26T19:47:52Z"
+    "Timestamp (EST)": "2024-08-23T04:09:17Z"
   },
   {
-    "Zip code": "46074",
-    "City": "Westfield",
-    "ChapterLeaderName": "Leo Sniderman",
-    "ChapterName": "Park Tudor Young Democrats",
-    "Timestamp (EST)": "2024-08-27T15:27:15Z"
+    "Zip code": "N/A",
+    "City": "N/A",
+    "ChapterLeaderName": "N/A",
+    "ChapterName": "N/A",
+    "Timestamp (EST)": "2024-08-22T08:07:33Z"
+  },
+  {
+    "Zip code": "N/A",
+    "City": "N/A",
+    "ChapterLeaderName": "N/A",
+    "ChapterName": "N/A",
+    "Timestamp (EST)": "2024-08-26T19:47:52Z"
   },
   {
     "Zip code": "N/A",
@@ -350,25 +343,11 @@
     "Timestamp (EST)": "2024-09-02T15:18:53Z"
   },
   {
-    "Zip code": "N/A",
-    "City": "N/A",
-    "ChapterLeaderName": "N/A",
-    "ChapterName": "N/A",
-    "Timestamp (EST)": "2024-09-02T01:54:58Z"
-  },
-  {
-    "Zip code": "64112",
-    "City": "Kansas City",
-    "ChapterLeaderName": "Annabelle Fernandez",
-    "ChapterName": "Pembroke Hill Liberals Club",
-    "Timestamp (EST)": "2024-09-03T14:36:15Z"
-  },
-  {
-    "Zip code": "N/A",
-    "City": "N/A",
-    "ChapterLeaderName": "N/A",
-    "ChapterName": "N/A",
-    "Timestamp (EST)": "2024-09-03T18:20:43Z"
+    "Zip code": "46074",
+    "City": "Westfield",
+    "ChapterLeaderName": "Leo Sniderman",
+    "ChapterName": "Park Tudor Young Democrats",
+    "Timestamp (EST)": "2024-08-27T15:27:15Z"
   },
   {
     "Zip code": "30318",
@@ -385,6 +364,20 @@
     "Timestamp (EST)": "2024-08-29T21:49:19Z"
   },
   {
+    "Zip code": "N/A",
+    "City": "N/A",
+    "ChapterLeaderName": "N/A",
+    "ChapterName": "N/A",
+    "Timestamp (EST)": "2024-09-02T01:54:58Z"
+  },
+  {
+    "Zip code": "N/A",
+    "City": "N/A",
+    "ChapterLeaderName": "N/A",
+    "ChapterName": "N/A",
+    "Timestamp (EST)": "2024-09-03T18:20:43Z"
+  },
+  {
     "Zip code": "63146",
     "City": "Saint Louis",
     "ChapterLeaderName": "Ray Rao",
@@ -392,18 +385,11 @@
     "Timestamp (EST)": "2024-09-03T19:09:00Z"
   },
   {
-    "Zip code": "N/A",
-    "City": "N/A",
-    "ChapterLeaderName": "Dev C",
-    "ChapterName": "Providence Chapter",
-    "Timestamp (EST)": "2024-09-03T22:12:31Z"
-  },
-  {
-    "Zip code": "N/A",
-    "City": "N/A",
-    "ChapterLeaderName": "N/A",
-    "ChapterName": "N/A",
-    "Timestamp (EST)": "2024-09-04T17:39:48Z"
+    "Zip code": "64112",
+    "City": "Kansas City",
+    "ChapterLeaderName": "Annabelle Fernandez",
+    "ChapterName": "Pembroke Hill Liberals Club",
+    "Timestamp (EST)": "2024-09-03T14:36:15Z"
   },
   {
     "Zip code": "N/A",
@@ -417,7 +403,21 @@
     "City": "N/A",
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
-    "Timestamp (EST)": "2024-09-08T23:23:33Z"
+    "Timestamp (EST)": "2024-09-04T17:39:48Z"
+  },
+  {
+    "Zip code": "N/A",
+    "City": "N/A",
+    "ChapterLeaderName": "Dev C",
+    "ChapterName": "Providence Chapter",
+    "Timestamp (EST)": "2024-09-03T22:12:31Z"
+  },
+  {
+    "Zip code": "N/A",
+    "City": "N/A",
+    "ChapterLeaderName": "N/A",
+    "ChapterName": "N/A",
+    "Timestamp (EST)": "2024-09-08T23:14:38Z"
   },
   {
     "Zip code": "93312",
@@ -434,13 +434,6 @@
     "Timestamp (EST)": "2024-09-08T23:13:22Z"
   },
   {
-    "Zip code": "N/A",
-    "City": "N/A",
-    "ChapterLeaderName": "N/A",
-    "ChapterName": "N/A",
-    "Timestamp (EST)": "2024-09-08T23:14:38Z"
-  },
-  {
     "Zip code": "53045",
     "City": "Brookfield",
     "ChapterLeaderName": "Alexandra orejuela",
@@ -452,14 +445,14 @@
     "City": "N/A",
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
-    "Timestamp (EST)": "2024-09-08T23:24:32Z"
+    "Timestamp (EST)": "2024-09-08T23:23:33Z"
   },
   {
     "Zip code": "N/A",
     "City": "N/A",
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
-    "Timestamp (EST)": "2024-09-08T23:26:19Z"
+    "Timestamp (EST)": "2024-09-08T23:24:32Z"
   },
   {
     "Zip code": "N/A",
@@ -480,6 +473,13 @@
     "City": "N/A",
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
+    "Timestamp (EST)": "2024-09-08T23:26:19Z"
+  },
+  {
+    "Zip code": "N/A",
+    "City": "N/A",
+    "ChapterLeaderName": "N/A",
+    "ChapterName": "N/A",
     "Timestamp (EST)": "2024-09-08T23:28:27Z"
   },
   {
@@ -491,24 +491,17 @@
   },
   {
     "Zip code": "N/A",
-    "City": "Springfield",
-    "ChapterLeaderName": "N/A",
-    "ChapterName": "N/A",
-    "Timestamp (EST)": "2024-09-08T23:30:07Z"
-  },
-  {
-    "Zip code": "59802",
-    "City": "Missoula",
-    "ChapterLeaderName": "Maia Rose Fishman Miller",
-    "ChapterName": "Hellgate HSDA",
-    "Timestamp (EST)": "2024-09-11T03:45:56Z"
-  },
-  {
-    "Zip code": "N/A",
     "City": "Philadelphia",
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
     "Timestamp (EST)": "2024-09-08T23:30:58Z"
+  },
+  {
+    "Zip code": "N/A",
+    "City": "Springfield",
+    "ChapterLeaderName": "N/A",
+    "ChapterName": "N/A",
+    "Timestamp (EST)": "2024-09-08T23:30:07Z"
   },
   {
     "Zip code": "95628",
@@ -519,10 +512,17 @@
   },
   {
     "Zip code": "91214",
-    "City": "La Crescenta",
+    "City": "La Crescenta-Montrose",
     "ChapterLeaderName": "Jeremy Choi-Kallen",
     "ChapterName": "Crescenta Valley High School Democrats (CVHSDEMS)",
-    "Timestamp (EST)": "2024-09-11T04:06:53Z"
+    "Timestamp (EST)": "2024-09-11T04:02:02Z"
+  },
+  {
+    "Zip code": "59802",
+    "City": "Missoula",
+    "ChapterLeaderName": "Maia Rose Fishman Miller",
+    "ChapterName": "Hellgate HSDA",
+    "Timestamp (EST)": "2024-09-11T03:45:56Z"
   },
   {
     "Zip code": "93003",
@@ -530,6 +530,13 @@
     "ChapterLeaderName": "Santanah Schnizler",
     "ChapterName": "Foothill Technology High School Democrats",
     "Timestamp (EST)": "2024-09-12T01:51:21Z"
+  },
+  {
+    "Zip code": "91214",
+    "City": "La Crescenta",
+    "ChapterLeaderName": "Jeremy Choi-Kallen",
+    "ChapterName": "Crescenta Valley High School Democrats (CVHSDEMS)",
+    "Timestamp (EST)": "2024-09-11T04:06:53Z"
   },
   {
     "Zip code": "92673",
@@ -543,35 +550,14 @@
     "City": "N/A",
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
+    "Timestamp (EST)": "2024-09-16T16:16:43Z"
+  },
+  {
+    "Zip code": "N/A",
+    "City": "N/A",
+    "ChapterLeaderName": "N/A",
+    "ChapterName": "N/A",
     "Timestamp (EST)": "2025-03-11T04:29:00Z"
-  },
-  {
-    "Zip code": "91214",
-    "City": "La Crescenta-Montrose",
-    "ChapterLeaderName": "Jeremy Choi-Kallen",
-    "ChapterName": "Crescenta Valley High School Democrats (CVHSDEMS)",
-    "Timestamp (EST)": "2024-09-11T04:02:02Z"
-  },
-  {
-    "Zip code": "N/A",
-    "City": "N/A",
-    "ChapterLeaderName": "N/A",
-    "ChapterName": "N/A",
-    "Timestamp (EST)": "2024-09-18T00:32:07Z"
-  },
-  {
-    "Zip code": "60625",
-    "City": "Chicago",
-    "ChapterLeaderName": "Amara Patras",
-    "ChapterName": "Northside College Prep HSDA",
-    "Timestamp (EST)": "2024-09-17T15:16:23Z"
-  },
-  {
-    "Zip code": "N/A",
-    "City": "N/A",
-    "ChapterLeaderName": "N/A",
-    "ChapterName": "N/A",
-    "Timestamp (EST)": "2024-09-17T02:16:13Z"
   },
   {
     "Zip code": "22901",
@@ -585,7 +571,21 @@
     "City": "N/A",
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
-    "Timestamp (EST)": "2024-09-26T22:05:44Z"
+    "Timestamp (EST)": "2024-09-18T00:32:07Z"
+  },
+  {
+    "Zip code": "N/A",
+    "City": "N/A",
+    "ChapterLeaderName": "N/A",
+    "ChapterName": "N/A",
+    "Timestamp (EST)": "2024-09-17T02:16:13Z"
+  },
+  {
+    "Zip code": "60625",
+    "City": "Chicago",
+    "ChapterLeaderName": "Amara Patras",
+    "ChapterName": "Northside College Prep HSDA",
+    "Timestamp (EST)": "2024-09-17T15:16:23Z"
   },
   {
     "Zip code": "27519",
@@ -595,25 +595,11 @@
     "Timestamp (EST)": "2024-09-19T11:56:25Z"
   },
   {
-    "Zip code": "11228",
-    "City": "Brooklyn",
-    "ChapterLeaderName": "Janis Tsang",
-    "ChapterName": "The South Brooklyn High School Democrats of America Chapter (SBHSDA/SBHSDEMS)",
-    "Timestamp (EST)": "2024-09-21T03:18:15Z"
-  },
-  {
-    "Zip code": "1201",
-    "City": "Pittsfield",
-    "ChapterLeaderName": "Brianna Jiang",
-    "ChapterName": "Young Democrats of Miss Hall's",
-    "Timestamp (EST)": "2024-09-25T13:37:16Z"
-  },
-  {
     "Zip code": "N/A",
     "City": "N/A",
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
-    "Timestamp (EST)": "2024-09-16T16:16:43Z"
+    "Timestamp (EST)": "2024-09-26T22:05:44Z"
   },
   {
     "Zip code": "N/A",
@@ -623,25 +609,11 @@
     "Timestamp (EST)": "2024-09-30T19:27:42Z"
   },
   {
-    "Zip code": "48085",
-    "City": "Troy",
-    "ChapterLeaderName": "Simra Santhosh",
-    "ChapterName": "Oakland County Chapter",
-    "Timestamp (EST)": "2024-10-02T16:13:34Z"
-  },
-  {
-    "Zip code": "49036",
-    "City": "Coldwater",
-    "ChapterLeaderName": "Dominick Roney",
-    "ChapterName": "Coldwater Senior High School ",
-    "Timestamp (EST)": "2024-10-03T00:21:45Z"
-  },
-  {
-    "Zip code": "08648",
-    "City": "Lawrenceville",
-    "ChapterLeaderName": "Ben Maughan",
-    "ChapterName": "The Lawrenceville School Young Democrats",
-    "Timestamp (EST)": "2024-10-04T18:04:04Z"
+    "Zip code": "11228",
+    "City": "Brooklyn",
+    "ChapterLeaderName": "Janis Tsang",
+    "ChapterName": "The South Brooklyn High School Democrats of America Chapter (SBHSDA/SBHSDEMS)",
+    "Timestamp (EST)": "2024-09-21T03:18:15Z"
   },
   {
     "Zip code": "N/A",
@@ -651,11 +623,25 @@
     "Timestamp (EST)": "2024-10-04T15:30:30Z"
   },
   {
-    "Zip code": "94707-1814",
-    "City": "Berkeley",
-    "ChapterLeaderName": "Saya Jameson",
-    "ChapterName": "Berkeley High School Democrats",
-    "Timestamp (EST)": "2024-10-06T19:52:57Z"
+    "Zip code": "49036",
+    "City": "Coldwater",
+    "ChapterLeaderName": "Dominick Roney",
+    "ChapterName": "Coldwater Senior High School ",
+    "Timestamp (EST)": "2024-10-03T00:21:45Z"
+  },
+  {
+    "Zip code": "48085",
+    "City": "Troy",
+    "ChapterLeaderName": "Simra Santhosh",
+    "ChapterName": "Oakland County Chapter",
+    "Timestamp (EST)": "2024-10-02T16:13:34Z"
+  },
+  {
+    "Zip code": "1201",
+    "City": "Pittsfield",
+    "ChapterLeaderName": "Brianna Jiang",
+    "ChapterName": "Young Democrats of Miss Hall's",
+    "Timestamp (EST)": "2024-09-25T13:37:16Z"
   },
   {
     "Zip code": "92037",
@@ -669,14 +655,28 @@
     "City": "N/A",
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
-    "Timestamp (EST)": "2024-10-08T04:53:03Z"
+    "Timestamp (EST)": "2024-10-07T21:53:11Z"
+  },
+  {
+    "Zip code": "08648",
+    "City": "Lawrenceville",
+    "ChapterLeaderName": "Ben Maughan",
+    "ChapterName": "The Lawrenceville School Young Democrats",
+    "Timestamp (EST)": "2024-10-04T18:04:04Z"
   },
   {
     "Zip code": "N/A",
     "City": "N/A",
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
-    "Timestamp (EST)": "2024-10-07T21:53:11Z"
+    "Timestamp (EST)": "2024-10-08T04:53:03Z"
+  },
+  {
+    "Zip code": "94707-1814",
+    "City": "Berkeley",
+    "ChapterLeaderName": "Saya Jameson",
+    "ChapterName": "Berkeley High School Democrats",
+    "Timestamp (EST)": "2024-10-06T19:52:57Z"
   },
   {
     "Zip code": "96734",
@@ -700,18 +700,18 @@
     "Timestamp (EST)": "2024-10-15T00:54:24Z"
   },
   {
-    "Zip code": "10522",
-    "City": "Dobbs Ferry",
-    "ChapterLeaderName": "Gabriella Luma",
-    "ChapterName": "Westchester County HSDA",
-    "Timestamp (EST)": "2024-10-15T13:33:48Z"
-  },
-  {
     "Zip code": "11355",
     "City": "Flushing",
     "ChapterLeaderName": "Jin Park",
     "ChapterName": "Queens",
     "Timestamp (EST)": "2024-10-17T02:01:57Z"
+  },
+  {
+    "Zip code": "10522",
+    "City": "Dobbs Ferry",
+    "ChapterLeaderName": "Gabriella Luma",
+    "ChapterName": "Westchester County HSDA",
+    "Timestamp (EST)": "2024-10-15T13:33:48Z"
   },
   {
     "Zip code": "N/A",
@@ -742,6 +742,13 @@
     "Timestamp (EST)": "2024-11-06T21:51:13Z"
   },
   {
+    "Zip code": "94588",
+    "City": "Pleasanton",
+    "ChapterLeaderName": "Swastik Sengupta",
+    "ChapterName": "High School Democrats ",
+    "Timestamp (EST)": "2024-11-01T01:32:46Z"
+  },
+  {
     "Zip code": "93003",
     "City": "Ventura",
     "ChapterLeaderName": "Santanah Schnizler",
@@ -749,11 +756,11 @@
     "Timestamp (EST)": "2024-11-01T20:39:03Z"
   },
   {
-    "Zip code": "94588",
-    "City": "Pleasanton",
-    "ChapterLeaderName": "Swastik Sengupta",
-    "ChapterName": "High School Democrats ",
-    "Timestamp (EST)": "2024-11-01T01:32:46Z"
+    "Zip code": "N/A",
+    "City": "N/A",
+    "ChapterLeaderName": "N/A",
+    "ChapterName": "N/A",
+    "Timestamp (EST)": "2024-11-14T01:35:12Z"
   },
   {
     "Zip code": "94587",
@@ -767,7 +774,7 @@
     "City": "N/A",
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
-    "Timestamp (EST)": "2024-11-14T01:35:12Z"
+    "Timestamp (EST)": "2024-11-17T18:06:20Z"
   },
   {
     "Zip code": "77845",
@@ -788,14 +795,14 @@
     "City": "N/A",
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
-    "Timestamp (EST)": "2024-11-18T21:15:14Z"
+    "Timestamp (EST)": "2024-11-20T22:11:42Z"
   },
   {
     "Zip code": "N/A",
     "City": "N/A",
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
-    "Timestamp (EST)": "2024-11-17T18:06:20Z"
+    "Timestamp (EST)": "2024-11-18T21:15:14Z"
   },
   {
     "Zip code": "N/A",
@@ -809,14 +816,7 @@
     "City": "N/A",
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
-    "Timestamp (EST)": "2024-11-20T22:11:42Z"
-  },
-  {
-    "Zip code": "23059",
-    "City": "Glen Allen",
-    "ChapterLeaderName": "Jack George",
-    "ChapterName": "Henrico High School Democrats",
-    "Timestamp (EST)": "2026-01-01T23:06:26Z"
+    "Timestamp (EST)": "2024-12-06T03:22:35Z"
   },
   {
     "Zip code": "60618",
@@ -826,18 +826,11 @@
     "Timestamp (EST)": "2026-07-27T01:02:20Z"
   },
   {
-    "Zip code": "N/A",
-    "City": "N/A",
-    "ChapterLeaderName": "N/A",
-    "ChapterName": "N/A",
-    "Timestamp (EST)": "2024-12-06T03:22:35Z"
-  },
-  {
-    "Zip code": "30809",
-    "City": "Evans",
-    "ChapterLeaderName": "Willow Ober",
-    "ChapterName": "YDA Greenbrier Highschool",
-    "Timestamp (EST)": "2024-12-06T14:11:20Z"
+    "Zip code": "23059",
+    "City": "Glen Allen",
+    "ChapterLeaderName": "Jack George",
+    "ChapterName": "Henrico High School Democrats",
+    "Timestamp (EST)": "2026-01-01T23:06:26Z"
   },
   {
     "Zip code": "28704",
@@ -852,6 +845,13 @@
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
     "Timestamp (EST)": "2025-01-05T23:23:11Z"
+  },
+  {
+    "Zip code": "30809",
+    "City": "Evans",
+    "ChapterLeaderName": "Willow Ober",
+    "ChapterName": "YDA Greenbrier Highschool",
+    "Timestamp (EST)": "2024-12-06T14:11:20Z"
   },
   {
     "Zip code": "N/A",
@@ -882,6 +882,13 @@
     "Timestamp (EST)": "2024-12-19T01:33:36Z"
   },
   {
+    "Zip code": "59901",
+    "City": "Kalispell",
+    "ChapterLeaderName": "Badge Busse",
+    "ChapterName": "Flathead High School Dems",
+    "Timestamp (EST)": "2024-12-25T03:00:12Z"
+  },
+  {
     "Zip code": "32205",
     "City": "Jacksonville",
     "ChapterLeaderName": "Vincent Barragan",
@@ -889,11 +896,11 @@
     "Timestamp (EST)": "2025-01-13T23:12:49Z"
   },
   {
-    "Zip code": "59901",
-    "City": "Kalispell",
-    "ChapterLeaderName": "Badge Busse",
-    "ChapterName": "Flathead High School Dems",
-    "Timestamp (EST)": "2024-12-25T03:00:12Z"
+    "Zip code": "N/A",
+    "City": "N/A",
+    "ChapterLeaderName": "N/A",
+    "ChapterName": "N/A",
+    "Timestamp (EST)": "2024-12-31T15:49:41Z"
   },
   {
     "Zip code": "75019",
@@ -910,6 +917,20 @@
     "Timestamp (EST)": "2025-01-02T17:53:48Z"
   },
   {
+    "Zip code": "47401",
+    "City": "Bloomington",
+    "ChapterLeaderName": "Jiin Hur",
+    "ChapterName": "BHSS Young Democrats",
+    "Timestamp (EST)": "2025-01-05T20:50:52Z"
+  },
+  {
+    "Zip code": "32922",
+    "City": "Cocoa",
+    "ChapterLeaderName": "Armani Cobb ",
+    "ChapterName": "Black Females Caucus",
+    "Timestamp (EST)": "2025-01-05T03:20:16Z"
+  },
+  {
     "Zip code": "60061",
     "City": "Vernon Hills",
     "ChapterLeaderName": "Ashva Ramesh",
@@ -924,39 +945,18 @@
     "Timestamp (EST)": "2025-01-03T19:29:52Z"
   },
   {
-    "Zip code": "32922",
-    "City": "Cocoa",
-    "ChapterLeaderName": "Armani Cobb ",
-    "ChapterName": "Black Females Caucus",
-    "Timestamp (EST)": "2025-01-05T03:20:16Z"
-  },
-  {
-    "Zip code": "47401",
-    "City": "Bloomington",
-    "ChapterLeaderName": "Jiin Hur",
-    "ChapterName": "BHSS Young Democrats",
-    "Timestamp (EST)": "2025-01-05T20:50:52Z"
+    "Zip code": "38671",
+    "City": "Southaven",
+    "ChapterLeaderName": "Tyler Crawford ",
+    "ChapterName": "High school democrats of Mississippi ",
+    "Timestamp (EST)": "2025-01-09T02:03:27Z"
   },
   {
     "Zip code": "N/A",
     "City": "N/A",
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
-    "Timestamp (EST)": "2024-12-31T15:49:41Z"
-  },
-  {
-    "Zip code": "94501",
-    "City": "Alameda",
-    "ChapterLeaderName": "Mateo Guimet-Keeney",
-    "ChapterName": "Alameda Young Democrats",
-    "Timestamp (EST)": "2025-01-10T16:54:48Z"
-  },
-  {
-    "Zip code": "38671",
-    "City": "Southaven",
-    "ChapterLeaderName": "Tyler Crawford ",
-    "ChapterName": "High school democrats of Mississippi ",
-    "Timestamp (EST)": "2025-01-09T02:03:27Z"
+    "Timestamp (EST)": "2025-01-13T20:47:49Z"
   },
   {
     "Zip code": "45036",
@@ -977,7 +977,14 @@
     "City": "N/A",
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
-    "Timestamp (EST)": "2025-01-13T20:47:49Z"
+    "Timestamp (EST)": "2025-01-23T00:47:01Z"
+  },
+  {
+    "Zip code": "94501",
+    "City": "Alameda",
+    "ChapterLeaderName": "Mateo Guimet-Keeney",
+    "ChapterName": "Alameda Young Democrats",
+    "Timestamp (EST)": "2025-01-10T16:54:48Z"
   },
   {
     "Zip code": "N/A",
@@ -985,13 +992,6 @@
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
     "Timestamp (EST)": "2025-01-18T04:30:47Z"
-  },
-  {
-    "Zip code": "N/A",
-    "City": "N/A",
-    "ChapterLeaderName": "N/A",
-    "ChapterName": "N/A",
-    "Timestamp (EST)": "2025-01-23T00:47:01Z"
   },
   {
     "Zip code": "N/A",
@@ -1008,6 +1008,13 @@
     "Timestamp (EST)": "2025-01-27T15:45:16Z"
   },
   {
+    "Zip code": "N/A",
+    "City": "N/A",
+    "ChapterLeaderName": "N/A",
+    "ChapterName": "N/A",
+    "Timestamp (EST)": "2025-02-03T19:52:58Z"
+  },
+  {
     "Zip code": "75070-7400",
     "City": "Mckinney",
     "ChapterLeaderName": "James Houston",
@@ -1022,18 +1029,18 @@
     "Timestamp (EST)": "2025-01-31T19:56:18Z"
   },
   {
-    "Zip code": "N/A",
-    "City": "N/A",
-    "ChapterLeaderName": "N/A",
-    "ChapterName": "N/A",
-    "Timestamp (EST)": "2025-02-03T19:52:58Z"
-  },
-  {
     "Zip code": "37404",
     "City": "Chattanooga",
     "ChapterLeaderName": "Reed Hampton",
     "ChapterName": "Hamilton County High School Democrats",
     "Timestamp (EST)": "2025-08-26T00:21:39Z"
+  },
+  {
+    "Zip code": "N/A",
+    "City": "N/A",
+    "ChapterLeaderName": "N/A",
+    "ChapterName": "N/A",
+    "Timestamp (EST)": "2025-03-03T23:47:38Z"
   },
   {
     "Zip code": "89138",
@@ -1057,13 +1064,6 @@
     "Timestamp (EST)": "2025-02-14T19:19:15Z"
   },
   {
-    "Zip code": "N/A",
-    "City": "N/A",
-    "ChapterLeaderName": "N/A",
-    "ChapterName": "N/A",
-    "Timestamp (EST)": "2025-03-03T23:47:38Z"
-  },
-  {
     "Zip code": "53024",
     "City": "Grafton",
     "ChapterLeaderName": "ethan poulos",
@@ -1078,11 +1078,11 @@
     "Timestamp (EST)": "2025-02-22T02:23:51Z"
   },
   {
-    "Zip code": "N/A",
-    "City": "N/A",
-    "ChapterLeaderName": "N/A",
-    "ChapterName": "N/A",
-    "Timestamp (EST)": "2025-02-24T02:54:29Z"
+    "Zip code": "90240",
+    "City": "Downey",
+    "ChapterLeaderName": "Israel Ramirez",
+    "ChapterName": "Loyola HS HSDA",
+    "Timestamp (EST)": "2025-02-22T00:31:09Z"
   },
   {
     "Zip code": "N/A",
@@ -1096,14 +1096,14 @@
     "City": "N/A",
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
-    "Timestamp (EST)": "2025-02-27T18:26:49Z"
+    "Timestamp (EST)": "2025-02-24T02:54:29Z"
   },
   {
-    "Zip code": "90240",
-    "City": "Downey",
-    "ChapterLeaderName": "Israel Ramirez",
-    "ChapterName": "Loyola HS HSDA",
-    "Timestamp (EST)": "2025-02-22T00:31:09Z"
+    "Zip code": "N/A",
+    "City": "N/A",
+    "ChapterLeaderName": "N/A",
+    "ChapterName": "N/A",
+    "Timestamp (EST)": "2025-02-27T18:26:49Z"
   },
   {
     "Zip code": "53081",
@@ -1120,6 +1120,13 @@
     "Timestamp (EST)": "2025-06-02T22:03:39Z"
   },
   {
+    "Zip code": "53142",
+    "City": "Kenosha",
+    "ChapterLeaderName": "Dayon McKnight",
+    "ChapterName": "Kenosha Chapter",
+    "Timestamp (EST)": "2025-03-03T23:50:35Z"
+  },
+  {
     "Zip code": "02359",
     "City": "Pembroke",
     "ChapterLeaderName": "Lorcan Finnigan",
@@ -1132,20 +1139,6 @@
     "ChapterLeaderName": "Hazel Seivers",
     "ChapterName": "CHS High School Democrats ",
     "Timestamp (EST)": "2025-03-13T17:49:37Z"
-  },
-  {
-    "Zip code": "53142",
-    "City": "Kenosha",
-    "ChapterLeaderName": "Dayon McKnight",
-    "ChapterName": "Kenosha Chapter",
-    "Timestamp (EST)": "2025-03-03T23:50:35Z"
-  },
-  {
-    "Zip code": "43016",
-    "City": "Dublin",
-    "ChapterLeaderName": "Nethra Denduluri",
-    "ChapterName": "Columbus",
-    "Timestamp (EST)": "2025-04-06T22:38:20Z"
   },
   {
     "Zip code": "999077",
@@ -1162,11 +1155,11 @@
     "Timestamp (EST)": "2025-04-14T12:25:22Z"
   },
   {
-    "Zip code": "28586",
-    "City": "Vanceboro",
-    "ChapterLeaderName": "Elijah Smallwood ",
-    "ChapterName": "Democratic Teens of Vanceboro & New Bern",
-    "Timestamp (EST)": "2026-03-27T22:55:06Z"
+    "Zip code": "43016",
+    "City": "Dublin",
+    "ChapterLeaderName": "Nethra Denduluri",
+    "ChapterName": "Columbus",
+    "Timestamp (EST)": "2025-04-06T22:38:20Z"
   },
   {
     "Zip code": "53110",
@@ -1176,11 +1169,11 @@
     "Timestamp (EST)": "2025-04-15T13:13:16Z"
   },
   {
-    "Zip code": "44147",
-    "City": "Broadview Heights",
-    "ChapterLeaderName": "Donald Karpowicz",
-    "ChapterName": "Northeast Ohio",
-    "Timestamp (EST)": "2025-04-16T13:14:35Z"
+    "Zip code": "28586",
+    "City": "Vanceboro",
+    "ChapterLeaderName": "Elijah Smallwood ",
+    "ChapterName": "Democratic Teens of Vanceboro & New Bern",
+    "Timestamp (EST)": "2026-03-27T22:55:06Z"
   },
   {
     "Zip code": "48073",
@@ -1195,6 +1188,13 @@
     "ChapterLeaderName": "Delilah Yick",
     "ChapterName": "HSDA of PYL",
     "Timestamp (EST)": "2025-04-17T02:12:35Z"
+  },
+  {
+    "Zip code": "44147",
+    "City": "Broadview Heights",
+    "ChapterLeaderName": "Donald Karpowicz",
+    "ChapterName": "Northeast Ohio",
+    "Timestamp (EST)": "2025-04-16T13:14:35Z"
   },
   {
     "Zip code": "N/A",
@@ -1218,13 +1218,6 @@
     "Timestamp (EST)": "2025-04-25T16:18:59Z"
   },
   {
-    "Zip code": "95747",
-    "City": "Roseville",
-    "ChapterLeaderName": "Mykola Klymenko",
-    "ChapterName": "West Park High Democrats",
-    "Timestamp (EST)": "2025-04-24T03:17:39Z"
-  },
-  {
     "Zip code": "71801",
     "City": "Hope",
     "ChapterLeaderName": "Jair Arroyo",
@@ -1232,11 +1225,11 @@
     "Timestamp (EST)": "2025-04-28T21:24:30Z"
   },
   {
-    "Zip code": "30062",
-    "City": "Marietta",
-    "ChapterLeaderName": "Sasha Thompson and Eliana Gerbi",
-    "ChapterName": "Holy Innocents' Episcopal School",
-    "Timestamp (EST)": "2025-05-01T03:22:02Z"
+    "Zip code": "95747",
+    "City": "Roseville",
+    "ChapterLeaderName": "Mykola Klymenko",
+    "ChapterName": "West Park High Democrats",
+    "Timestamp (EST)": "2025-04-24T03:17:39Z"
   },
   {
     "Zip code": "20854",
@@ -1246,11 +1239,25 @@
     "Timestamp (EST)": "2025-05-03T06:21:40Z"
   },
   {
+    "Zip code": "30062",
+    "City": "Marietta",
+    "ChapterLeaderName": "Sasha Thompson and Eliana Gerbi",
+    "ChapterName": "Holy Innocents' Episcopal School",
+    "Timestamp (EST)": "2025-05-01T03:22:02Z"
+  },
+  {
     "Zip code": "55720",
     "City": "Cloquet",
     "ChapterLeaderName": "Liam Reeves",
     "ChapterName": "Carlton County High School Democrats ",
     "Timestamp (EST)": "2026-03-20T15:02:59Z"
+  },
+  {
+    "Zip code": "44135",
+    "City": "Cleveland",
+    "ChapterLeaderName": "Emerson Krauss ",
+    "ChapterName": "Northeast Ohio ",
+    "Timestamp (EST)": "2025-05-22T15:28:34Z"
   },
   {
     "Zip code": "89128",
@@ -1260,11 +1267,11 @@
     "Timestamp (EST)": "2025-10-26T21:02:37Z"
   },
   {
-    "Zip code": "44135",
-    "City": "Cleveland",
-    "ChapterLeaderName": "Emerson Krauss ",
-    "ChapterName": "Northeast Ohio ",
-    "Timestamp (EST)": "2025-05-22T15:28:34Z"
+    "Zip code": "95126",
+    "City": "San Jose",
+    "ChapterLeaderName": "Imraan Mohammed",
+    "ChapterName": "Bellarmine College Preparatory High School Democrats",
+    "Timestamp (EST)": "2025-06-04T03:25:25Z"
   },
   {
     "Zip code": "91326",
@@ -1281,13 +1288,6 @@
     "Timestamp (EST)": "2025-05-31T00:55:56Z"
   },
   {
-    "Zip code": "95126",
-    "City": "San Jose",
-    "ChapterLeaderName": "Imraan Mohammed",
-    "ChapterName": "Bellarmine College Preparatory High School Democrats",
-    "Timestamp (EST)": "2025-06-04T03:25:25Z"
-  },
-  {
     "Zip code": "N/A",
     "City": "N/A",
     "ChapterLeaderName": "N/A",
@@ -1302,39 +1302,11 @@
     "Timestamp (EST)": "2025-06-14T03:01:18Z"
   },
   {
-    "Zip code": "N/A",
-    "City": "N/A",
-    "ChapterLeaderName": "Shane Fowler",
-    "ChapterName": "Eaton County High School Democrats",
-    "Timestamp (EST)": "2025-06-17T23:31:57Z"
-  },
-  {
     "Zip code": "CA",
     "City": "Fremont",
     "ChapterLeaderName": "Aanya Patel",
     "ChapterName": "Fremont Mission San Jose  ",
     "Timestamp (EST)": "2025-06-20T06:24:32Z"
-  },
-  {
-    "Zip code": "72701",
-    "City": "Fayetteville",
-    "ChapterLeaderName": "Fayetteville High School",
-    "ChapterName": "Fayetteville High School",
-    "Timestamp (EST)": "2025-06-24T01:13:59Z"
-  },
-  {
-    "Zip code": "72034",
-    "City": "Conway",
-    "ChapterLeaderName": "Martha Winningham",
-    "ChapterName": "Conway High School",
-    "Timestamp (EST)": "2025-06-24T01:24:57Z"
-  },
-  {
-    "Zip code": "72758",
-    "City": "Rogers",
-    "ChapterLeaderName": "Ruby Diaz",
-    "ChapterName": "Rogers High School",
-    "Timestamp (EST)": "2025-06-24T01:20:50Z"
   },
   {
     "Zip code": "72023",
@@ -1344,11 +1316,53 @@
     "Timestamp (EST)": "2025-06-24T01:01:31Z"
   },
   {
+    "Zip code": "72701",
+    "City": "Fayetteville",
+    "ChapterLeaderName": "Fayetteville High School",
+    "ChapterName": "Fayetteville High School",
+    "Timestamp (EST)": "2025-06-24T01:13:59Z"
+  },
+  {
+    "Zip code": "N/A",
+    "City": "N/A",
+    "ChapterLeaderName": "Shane Fowler",
+    "ChapterName": "Eaton County High School Democrats",
+    "Timestamp (EST)": "2025-06-17T23:31:57Z"
+  },
+  {
+    "Zip code": "72956",
+    "City": "Van Buren",
+    "ChapterLeaderName": "Lillie Dawes",
+    "ChapterName": "Van Buren High School",
+    "Timestamp (EST)": "2025-06-24T00:55:42Z"
+  },
+  {
+    "Zip code": "72758",
+    "City": "Rogers",
+    "ChapterLeaderName": "Ruby Diaz",
+    "ChapterName": "Rogers High School",
+    "Timestamp (EST)": "2025-06-24T01:20:50Z"
+  },
+  {
+    "Zip code": "72034",
+    "City": "Conway",
+    "ChapterLeaderName": "Martha Winningham",
+    "ChapterName": "Conway High School",
+    "Timestamp (EST)": "2025-06-24T01:24:57Z"
+  },
+  {
     "Zip code": "77386",
     "City": "Spring",
     "ChapterLeaderName": "Christian Cerda",
     "ChapterName": "Montgomery County High School Democrats ",
     "Timestamp (EST)": "2025-06-27T21:35:48Z"
+  },
+  {
+    "Zip code": "N/A",
+    "City": "N/A",
+    "ChapterLeaderName": "N/A",
+    "ChapterName": "N/A",
+    "Timestamp (EST)": "2025-06-27T23:37:21Z"
   },
   {
     "Zip code": "33897",
@@ -1362,14 +1376,7 @@
     "City": "N/A",
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
-    "Timestamp (EST)": "2025-06-27T23:37:21Z"
-  },
-  {
-    "Zip code": "72956",
-    "City": "Van Buren",
-    "ChapterLeaderName": "Lillie Dawes",
-    "ChapterName": "Van Buren High School",
-    "Timestamp (EST)": "2025-06-24T00:55:42Z"
+    "Timestamp (EST)": "2025-07-07T17:16:05Z"
   },
   {
     "Zip code": "8810",
@@ -1379,18 +1386,18 @@
     "Timestamp (EST)": "2025-09-16T00:23:54Z"
   },
   {
-    "Zip code": "N/A",
-    "City": "N/A",
-    "ChapterLeaderName": "N/A",
-    "ChapterName": "N/A",
-    "Timestamp (EST)": "2025-07-07T17:16:05Z"
-  },
-  {
     "Zip code": "60505-4236",
     "City": "Aurora",
     "ChapterLeaderName": "Ricardo Herrera Melendez",
     "ChapterName": "Kane-DuPage High School Democrats",
     "Timestamp (EST)": "2025-07-04T20:04:11Z"
+  },
+  {
+    "Zip code": "25035",
+    "City": "Cabin Creek",
+    "ChapterLeaderName": "Jaden Lukowicz",
+    "ChapterName": "Kannawah County HSDA",
+    "Timestamp (EST)": "2025-07-11T18:44:01Z"
   },
   {
     "Zip code": "21136",
@@ -1407,25 +1414,11 @@
     "Timestamp (EST)": "2025-07-12T01:22:53Z"
   },
   {
-    "Zip code": "25035",
-    "City": "Cabin Creek",
-    "ChapterLeaderName": "Jaden Lukowicz",
-    "ChapterName": "Kannawah County HSDA",
-    "Timestamp (EST)": "2025-07-11T18:44:01Z"
-  },
-  {
     "Zip code": "07974",
     "City": "New Providence",
     "ChapterLeaderName": "Sohan Saggar & Sofia Gallo-Mora",
     "ChapterName": "Union County High School Democrats",
     "Timestamp (EST)": "2025-07-20T19:27:24Z"
-  },
-  {
-    "Zip code": "44236",
-    "City": "Hudson",
-    "ChapterLeaderName": "Josh Carter",
-    "ChapterName": "Hudson High School Young Democrats ",
-    "Timestamp (EST)": "2025-11-14T18:50:29Z"
   },
   {
     "Zip code": "N/A",
@@ -1442,11 +1435,11 @@
     "Timestamp (EST)": "2025-07-25T17:25:56Z"
   },
   {
-    "Zip code": "31324",
-    "City": "Richmond Hill",
-    "ChapterLeaderName": "Mia Popovich",
-    "ChapterName": "Richmond Hill High School Democrats",
-    "Timestamp (EST)": "2025-08-05T14:23:55Z"
+    "Zip code": "44236",
+    "City": "Hudson",
+    "ChapterLeaderName": "Josh Carter",
+    "ChapterName": "Hudson High School Young Democrats ",
+    "Timestamp (EST)": "2025-11-14T18:50:29Z"
   },
   {
     "Zip code": "75024",
@@ -1456,11 +1449,18 @@
     "Timestamp (EST)": "2025-07-31T00:53:58Z"
   },
   {
-    "Zip code": "07746",
-    "City": "Marlboro",
-    "ChapterLeaderName": "Sindhu Addepalli",
-    "ChapterName": "Monmouth County Chapter",
-    "Timestamp (EST)": "2025-08-10T21:40:50Z"
+    "Zip code": "08820",
+    "City": "Edison",
+    "ChapterLeaderName": "Hartaj Singh",
+    "ChapterName": "Middlesex County Chapter",
+    "Timestamp (EST)": "2025-08-01T00:32:07Z"
+  },
+  {
+    "Zip code": "31324",
+    "City": "Richmond Hill",
+    "ChapterLeaderName": "Mia Popovich",
+    "ChapterName": "Richmond Hill High School Democrats",
+    "Timestamp (EST)": "2025-08-05T14:23:55Z"
   },
   {
     "Zip code": "33487",
@@ -1477,18 +1477,11 @@
     "Timestamp (EST)": "2025-08-06T20:23:27Z"
   },
   {
-    "Zip code": "46818",
-    "City": "Fort Wayne",
-    "ChapterLeaderName": "Malek Kamal",
-    "ChapterName": "Young Progressives",
-    "Timestamp (EST)": "2025-08-11T14:46:06Z"
-  },
-  {
-    "Zip code": "06804",
-    "City": "Brookfield",
-    "ChapterLeaderName": "Allison Tran",
-    "ChapterName": "Fairfield County High School Democrats",
-    "Timestamp (EST)": "2025-08-11T21:03:49Z"
+    "Zip code": "07746",
+    "City": "Marlboro",
+    "ChapterLeaderName": "Sindhu Addepalli",
+    "ChapterName": "Monmouth County Chapter",
+    "Timestamp (EST)": "2025-08-10T21:40:50Z"
   },
   {
     "Zip code": "20148",
@@ -1498,11 +1491,25 @@
     "Timestamp (EST)": "2025-08-12T15:59:49Z"
   },
   {
+    "Zip code": "46818",
+    "City": "Fort Wayne",
+    "ChapterLeaderName": "Malek Kamal",
+    "ChapterName": "Young Progressives",
+    "Timestamp (EST)": "2025-08-11T14:46:06Z"
+  },
+  {
     "Zip code": "91377",
     "City": "Moorpark ",
     "ChapterLeaderName": "Eva Hand",
     "ChapterName": "Oak Park High School (Ca) High School Democrats of America (OPHSHSDA)",
     "Timestamp (EST)": "2025-08-13T19:19:53Z"
+  },
+  {
+    "Zip code": "06804",
+    "City": "Brookfield",
+    "ChapterLeaderName": "Allison Tran",
+    "ChapterName": "Fairfield County High School Democrats",
+    "Timestamp (EST)": "2025-08-11T21:03:49Z"
   },
   {
     "Zip code": "44133",
@@ -1512,18 +1519,18 @@
     "Timestamp (EST)": "2025-08-14T23:05:00Z"
   },
   {
-    "Zip code": "30548",
-    "City": "Hoschton",
-    "ChapterLeaderName": "Aiden Yang",
-    "ChapterName": "Mill Creek High School Democrats",
-    "Timestamp (EST)": "2025-08-18T00:49:34Z"
-  },
-  {
     "Zip code": "72764",
     "City": "Springdale",
     "ChapterLeaderName": "Kinley Wallis",
     "ChapterName": "Don Tyson School of Innovation",
     "Timestamp (EST)": "2025-08-20T16:38:00Z"
+  },
+  {
+    "Zip code": "N/A",
+    "City": "N/A",
+    "ChapterLeaderName": "N/A",
+    "ChapterName": "N/A",
+    "Timestamp (EST)": "2025-08-25T12:51:02Z"
   },
   {
     "Zip code": "27519",
@@ -1537,14 +1544,14 @@
     "City": "N/A",
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
-    "Timestamp (EST)": "2025-08-25T12:51:02Z"
+    "Timestamp (EST)": "2025-08-25T22:33:40Z"
   },
   {
-    "Zip code": "08820",
-    "City": "Edison",
-    "ChapterLeaderName": "Hartaj Singh",
-    "ChapterName": "Middlesex County Chapter",
-    "Timestamp (EST)": "2025-08-01T00:32:07Z"
+    "Zip code": "30548",
+    "City": "Hoschton",
+    "ChapterLeaderName": "Aiden Yang",
+    "ChapterName": "Mill Creek High School Democrats",
+    "Timestamp (EST)": "2025-08-18T00:49:34Z"
   },
   {
     "Zip code": "N/A",
@@ -1552,13 +1559,6 @@
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
     "Timestamp (EST)": "2025-08-26T00:32:29Z"
-  },
-  {
-    "Zip code": "N/A",
-    "City": "N/A",
-    "ChapterLeaderName": "N/A",
-    "ChapterName": "N/A",
-    "Timestamp (EST)": "2025-08-25T22:33:40Z"
   },
   {
     "Zip code": "94555",
@@ -1596,18 +1596,25 @@
     "Timestamp (EST)": "2025-08-27T20:28:16Z"
   },
   {
-    "Zip code": "24015",
-    "City": "Roanoke",
-    "ChapterLeaderName": "Miriam Lee",
-    "ChapterName": "Patrick Henry High School Democrats ",
-    "Timestamp (EST)": "2026-01-01T23:18:09Z"
-  },
-  {
     "Zip code": "43054",
     "City": "New Albany",
     "ChapterLeaderName": "Harun Siddiqui",
     "ChapterName": "Franklin County High School Democrats",
     "Timestamp (EST)": "2025-09-07T16:08:40Z"
+  },
+  {
+    "Zip code": "98006",
+    "City": "Bellevue",
+    "ChapterLeaderName": "Max Kumar",
+    "ChapterName": "Eastside High School Democrats",
+    "Timestamp (EST)": "2025-09-09T20:30:37Z"
+  },
+  {
+    "Zip code": "24015",
+    "City": "Roanoke",
+    "ChapterLeaderName": "Miriam Lee",
+    "ChapterName": "Patrick Henry High School Democrats ",
+    "Timestamp (EST)": "2026-01-01T23:18:09Z"
   },
   {
     "Zip code": "64153",
@@ -1624,11 +1631,11 @@
     "Timestamp (EST)": "2025-09-08T18:10:15Z"
   },
   {
-    "Zip code": "98006",
-    "City": "Bellevue",
-    "ChapterLeaderName": "Max Kumar",
-    "ChapterName": "Eastside High School Democrats",
-    "Timestamp (EST)": "2025-09-09T20:30:37Z"
+    "Zip code": "63124",
+    "City": "Saint Louis",
+    "ChapterLeaderName": "Henry Madden",
+    "ChapterName": "Young Democrats of Ladue ",
+    "Timestamp (EST)": "2025-09-10T03:58:53Z"
   },
   {
     "Zip code": "59901",
@@ -1638,11 +1645,11 @@
     "Timestamp (EST)": "2025-09-10T17:49:01Z"
   },
   {
-    "Zip code": "63124",
-    "City": "Saint Louis",
-    "ChapterLeaderName": "Henry Madden",
-    "ChapterName": "Young Democrats of Ladue ",
-    "Timestamp (EST)": "2025-09-10T03:58:53Z"
+    "Zip code": "74017-4915",
+    "City": "Claremore",
+    "ChapterLeaderName": "Asia Roper",
+    "ChapterName": "Young Democrats",
+    "Timestamp (EST)": "2025-09-12T15:37:46Z"
   },
   {
     "Zip code": "29486",
@@ -1652,11 +1659,11 @@
     "Timestamp (EST)": "2025-09-13T02:12:37Z"
   },
   {
-    "Zip code": "74017-4915",
-    "City": "Claremore",
-    "ChapterLeaderName": "Asia Roper",
-    "ChapterName": "Young Democrats",
-    "Timestamp (EST)": "2025-09-12T15:37:46Z"
+    "Zip code": "N/A",
+    "City": "N/A",
+    "ChapterLeaderName": "N/A",
+    "ChapterName": "N/A",
+    "Timestamp (EST)": "2025-09-16T20:41:42Z"
   },
   {
     "Zip code": "59601",
@@ -1673,13 +1680,6 @@
     "Timestamp (EST)": "2025-09-18T13:10:19Z"
   },
   {
-    "Zip code": "84010",
-    "City": "Bountiful",
-    "ChapterLeaderName": "John Alley",
-    "ChapterName": "Bountiful HSDA",
-    "Timestamp (EST)": "2025-09-20T00:14:08Z"
-  },
-  {
     "Zip code": "48069",
     "City": "Pleasant Ridge",
     "ChapterLeaderName": "Fiona Schwartz ",
@@ -1691,14 +1691,14 @@
     "City": "N/A",
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
-    "Timestamp (EST)": "2025-09-16T20:41:42Z"
+    "Timestamp (EST)": "2025-09-21T23:21:12Z"
   },
   {
-    "Zip code": "N/A",
-    "City": "N/A",
-    "ChapterLeaderName": "N/A",
-    "ChapterName": "N/A",
-    "Timestamp (EST)": "2025-09-21T23:21:12Z"
+    "Zip code": "84010",
+    "City": "Bountiful",
+    "ChapterLeaderName": "John Alley",
+    "ChapterName": "Bountiful HSDA",
+    "Timestamp (EST)": "2025-09-20T00:14:08Z"
   },
   {
     "Zip code": "48103",
@@ -1715,20 +1715,6 @@
     "Timestamp (EST)": "2025-09-24T02:56:49Z"
   },
   {
-    "Zip code": "54538",
-    "City": "Lac Du Flambeau",
-    "ChapterLeaderName": "Jett Day",
-    "ChapterName": "Lakeland High School Democrats",
-    "Timestamp (EST)": "2025-09-25T21:31:21Z"
-  },
-  {
-    "Zip code": "90266",
-    "City": "Manhattan Beach",
-    "ChapterLeaderName": "Paige Gilmer",
-    "ChapterName": "Manhattan Beadch",
-    "Timestamp (EST)": "2025-10-02T23:41:44Z"
-  },
-  {
     "Zip code": "02026",
     "City": "Dedham",
     "ChapterLeaderName": "Lauren Peloquin ",
@@ -1743,25 +1729,25 @@
     "Timestamp (EST)": "2025-10-02T22:49:13Z"
   },
   {
+    "Zip code": "54538",
+    "City": "Lac Du Flambeau",
+    "ChapterLeaderName": "Jett Day",
+    "ChapterName": "Lakeland High School Democrats",
+    "Timestamp (EST)": "2025-09-25T21:31:21Z"
+  },
+  {
+    "Zip code": "90266",
+    "City": "Manhattan Beach",
+    "ChapterLeaderName": "Paige Gilmer",
+    "ChapterName": "Manhattan Beadch",
+    "Timestamp (EST)": "2025-10-02T23:41:44Z"
+  },
+  {
     "Zip code": "N/A",
     "City": "N/A",
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
     "Timestamp (EST)": "2025-10-03T02:26:19Z"
-  },
-  {
-    "Zip code": "90275",
-    "City": "Rancho Palos Verdes",
-    "ChapterLeaderName": "Timothy Liu",
-    "ChapterName": "Peninsula Dems",
-    "Timestamp (EST)": "2025-10-06T07:02:32Z"
-  },
-  {
-    "Zip code": "01915",
-    "City": "Beverly",
-    "ChapterLeaderName": "Helene M Johnson",
-    "ChapterName": "Beverly Highschool Democrats",
-    "Timestamp (EST)": "2025-10-08T19:37:13Z"
   },
   {
     "Zip code": "78373",
@@ -1771,11 +1757,25 @@
     "Timestamp (EST)": "2025-10-03T23:34:06Z"
   },
   {
+    "Zip code": "90275",
+    "City": "Rancho Palos Verdes",
+    "ChapterLeaderName": "Timothy Liu",
+    "ChapterName": "Peninsula Dems",
+    "Timestamp (EST)": "2025-10-06T07:02:32Z"
+  },
+  {
     "Zip code": "19063",
     "City": "Media",
     "ChapterLeaderName": "Asher Matthews",
     "ChapterName": "Penncrest High School Democrats",
     "Timestamp (EST)": "2025-10-06T16:58:58Z"
+  },
+  {
+    "Zip code": "01915",
+    "City": "Beverly",
+    "ChapterLeaderName": "Helene M Johnson",
+    "ChapterName": "Beverly Highschool Democrats",
+    "Timestamp (EST)": "2025-10-08T19:37:13Z"
   },
   {
     "Zip code": "30331",
@@ -1789,7 +1789,7 @@
     "City": "N/A",
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
-    "Timestamp (EST)": "2025-10-19T06:02:19Z"
+    "Timestamp (EST)": "2025-10-13T13:06:01Z"
   },
   {
     "Zip code": "51546",
@@ -1799,6 +1799,13 @@
     "Timestamp (EST)": "2026-01-07T05:14:29Z"
   },
   {
+    "Zip code": "N/A",
+    "City": "N/A",
+    "ChapterLeaderName": "N/A",
+    "ChapterName": "N/A",
+    "Timestamp (EST)": "2025-10-19T06:02:19Z"
+  },
+  {
     "Zip code": "36879",
     "City": "Waverly",
     "ChapterLeaderName": "Elizabeth Smoot",
@@ -1806,18 +1813,11 @@
     "Timestamp (EST)": "2025-10-12T17:38:43Z"
   },
   {
-    "Zip code": "N/A",
-    "City": "N/A",
-    "ChapterLeaderName": "N/A",
-    "ChapterName": "N/A",
-    "Timestamp (EST)": "2025-10-13T13:06:01Z"
-  },
-  {
-    "Zip code": "29707",
-    "City": "Fort Mill",
-    "ChapterLeaderName": "Ayden Quinn ",
-    "ChapterName": "Students for Change",
-    "Timestamp (EST)": "2025-10-19T13:41:02Z"
+    "Zip code": "96713",
+    "City": "Hana",
+    "ChapterLeaderName": "Anju Bekkum",
+    "ChapterName": "Rural High School Democrats of Maui Nui Islands",
+    "Timestamp (EST)": "2025-10-20T00:15:02Z"
   },
   {
     "Zip code": "N/A",
@@ -1827,11 +1827,11 @@
     "Timestamp (EST)": "2025-10-20T03:26:56Z"
   },
   {
-    "Zip code": "96713",
-    "City": "Hana",
-    "ChapterLeaderName": "Anju Bekkum",
-    "ChapterName": "Rural High School Democrats of Maui Nui Islands",
-    "Timestamp (EST)": "2025-10-20T00:15:02Z"
+    "Zip code": "29707",
+    "City": "Fort Mill",
+    "ChapterLeaderName": "Ayden Quinn ",
+    "ChapterName": "Students for Change",
+    "Timestamp (EST)": "2025-10-19T13:41:02Z"
   },
   {
     "Zip code": "06489",
@@ -1848,11 +1848,11 @@
     "Timestamp (EST)": "2025-10-20T22:38:39Z"
   },
   {
-    "Zip code": "12057",
-    "City": "Eagle Bridge",
-    "ChapterLeaderName": "Ethan McMahon",
-    "ChapterName": "HFCS HSDA",
-    "Timestamp (EST)": "2025-10-20T23:34:51Z"
+    "Zip code": "N/A",
+    "City": "N/A",
+    "ChapterLeaderName": "N/A",
+    "ChapterName": "N/A",
+    "Timestamp (EST)": "2026-01-01T23:17:21Z"
   },
   {
     "Zip code": "32828",
@@ -1862,18 +1862,11 @@
     "Timestamp (EST)": "2025-10-21T22:41:31Z"
   },
   {
-    "Zip code": "N/A",
-    "City": "N/A",
-    "ChapterLeaderName": "N/A",
-    "ChapterName": "N/A",
-    "Timestamp (EST)": "2026-01-01T23:17:21Z"
-  },
-  {
-    "Zip code": "N/A",
-    "City": "N/A",
-    "ChapterLeaderName": "Sneha Kunwor",
-    "ChapterName": "Harris County Teen Democrats ",
-    "Timestamp (EST)": "2025-10-23T19:39:15Z"
+    "Zip code": "12057",
+    "City": "Eagle Bridge",
+    "ChapterLeaderName": "Ethan McMahon",
+    "ChapterName": "HFCS HSDA",
+    "Timestamp (EST)": "2025-10-20T23:34:51Z"
   },
   {
     "Zip code": "20136",
@@ -1883,11 +1876,32 @@
     "Timestamp (EST)": "2026-01-01T23:16:27Z"
   },
   {
+    "Zip code": "N/A",
+    "City": "N/A",
+    "ChapterLeaderName": "Sneha Kunwor",
+    "ChapterName": "Harris County Teen Democrats ",
+    "Timestamp (EST)": "2025-10-23T19:39:15Z"
+  },
+  {
     "Zip code": "54915",
     "City": "Appleton",
     "ChapterLeaderName": "William Quick",
     "ChapterName": "Appleton East High School Democrats",
     "Timestamp (EST)": "2025-10-24T14:01:11Z"
+  },
+  {
+    "Zip code": "22102",
+    "City": "Mc Lean",
+    "ChapterLeaderName": "Merziya Ahmed",
+    "ChapterName": "Young Democrats",
+    "Timestamp (EST)": "2025-10-26T01:55:26Z"
+  },
+  {
+    "Zip code": "85711",
+    "City": "Tucson",
+    "ChapterLeaderName": "Ali Al Kinani",
+    "ChapterName": "High School Democrats of Rincon-University",
+    "Timestamp (EST)": "2025-10-24T16:35:07Z"
   },
   {
     "Zip code": "N/A",
@@ -1904,25 +1918,18 @@
     "Timestamp (EST)": "2025-11-04T18:17:39Z"
   },
   {
-    "Zip code": "85711",
-    "City": "Tucson",
-    "ChapterLeaderName": "Ali Al Kinani",
-    "ChapterName": "High School Democrats of Rincon-University",
-    "Timestamp (EST)": "2025-10-24T16:35:07Z"
-  },
-  {
-    "Zip code": "22102",
-    "City": "Mc Lean",
-    "ChapterLeaderName": "Merziya Ahmed",
-    "ChapterName": "Young Democrats",
-    "Timestamp (EST)": "2025-10-26T01:55:26Z"
-  },
-  {
     "Zip code": "41701",
     "City": "Hazard",
     "ChapterLeaderName": "Preston Hall",
     "ChapterName": "Hazard High School Young Democrats Club",
     "Timestamp (EST)": "2025-10-30T18:30:41Z"
+  },
+  {
+    "Zip code": "34787",
+    "City": "Winter Garden",
+    "ChapterLeaderName": "Peyton Brown",
+    "ChapterName": "Horizon Democrats",
+    "Timestamp (EST)": "2025-11-07T20:12:29Z"
   },
   {
     "Zip code": "7104",
@@ -1946,18 +1953,25 @@
     "Timestamp (EST)": "2025-11-10T03:24:01Z"
   },
   {
-    "Zip code": "54660",
-    "City": "Tomah",
-    "ChapterLeaderName": "William Jacobsen",
-    "ChapterName": "Tomah High School Democrats ",
-    "Timestamp (EST)": "2025-11-11T23:43:15Z"
-  },
-  {
     "Zip code": "74055",
     "City": "Owasso",
     "ChapterLeaderName": "Jackson Lee Wadkins",
     "ChapterName": "Owasso High School Democrats",
     "Timestamp (EST)": "2025-11-14T00:08:43Z"
+  },
+  {
+    "Zip code": "N/A",
+    "City": "Memphis",
+    "ChapterLeaderName": "Rubi Salgado",
+    "ChapterName": "Shelby County High School Democrats",
+    "Timestamp (EST)": "2025-11-14T05:13:29Z"
+  },
+  {
+    "Zip code": "54660",
+    "City": "Tomah",
+    "ChapterLeaderName": "William Jacobsen",
+    "ChapterName": "Tomah High School Democrats ",
+    "Timestamp (EST)": "2025-11-11T23:43:15Z"
   },
   {
     "Zip code": "N/A",
@@ -1975,13 +1989,6 @@
   },
   {
     "Zip code": "N/A",
-    "City": "Memphis",
-    "ChapterLeaderName": "Rubi Salgado",
-    "ChapterName": "Shelby County High School Democrats",
-    "Timestamp (EST)": "2025-11-14T05:13:29Z"
-  },
-  {
-    "Zip code": "N/A",
     "City": "N/A",
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
@@ -1995,11 +2002,11 @@
     "Timestamp (EST)": "2025-11-15T22:26:03Z"
   },
   {
-    "Zip code": "34787",
-    "City": "Winter Garden",
-    "ChapterLeaderName": "Peyton Brown",
-    "ChapterName": "Horizon Democrats",
-    "Timestamp (EST)": "2025-11-07T20:12:29Z"
+    "Zip code": "65202",
+    "City": "Columbia",
+    "ChapterLeaderName": "Gannon Seyer",
+    "ChapterName": "Boone County High School Democrats",
+    "Timestamp (EST)": "2025-11-16T18:50:27Z"
   },
   {
     "Zip code": "46032",
@@ -2009,20 +2016,6 @@
     "Timestamp (EST)": "2025-11-18T21:23:22Z"
   },
   {
-    "Zip code": "23455",
-    "City": "Virginia Beach",
-    "ChapterLeaderName": "Alexis Irwin and Anita Chen",
-    "ChapterName": "Highschool Democrats of Cox Highschool",
-    "Timestamp (EST)": "2025-11-19T16:59:26Z"
-  },
-  {
-    "Zip code": "65202",
-    "City": "Columbia",
-    "ChapterLeaderName": "Gannon Seyer",
-    "ChapterName": "Boone County High School Democrats",
-    "Timestamp (EST)": "2025-11-16T18:50:27Z"
-  },
-  {
     "Zip code": "89523",
     "City": "Reno",
     "ChapterLeaderName": "Liam McCall",
@@ -2030,11 +2023,11 @@
     "Timestamp (EST)": "2025-11-19T07:53:07Z"
   },
   {
-    "Zip code": "17225",
-    "City": "Greencastle",
-    "ChapterLeaderName": "Elayna Hamm",
-    "ChapterName": "Franklin County High School Democrats",
-    "Timestamp (EST)": "2025-11-25T14:45:22Z"
+    "Zip code": "23455",
+    "City": "Virginia Beach",
+    "ChapterLeaderName": "Alexis Irwin and Anita Chen",
+    "ChapterName": "Highschool Democrats of Cox Highschool",
+    "Timestamp (EST)": "2025-11-19T16:59:26Z"
   },
   {
     "Zip code": "N/A",
@@ -2044,6 +2037,13 @@
     "Timestamp (EST)": "2025-12-22T20:21:27Z"
   },
   {
+    "Zip code": "28269",
+    "City": "Charlotte",
+    "ChapterLeaderName": "Cady Norman and Sophia Palos",
+    "ChapterName": "Lake Norman Charyer",
+    "Timestamp (EST)": "2026-08-25T16:51:49Z"
+  },
+  {
     "Zip code": "19057",
     "City": "Levittown",
     "ChapterLeaderName": "Payne Engle",
@@ -2051,11 +2051,11 @@
     "Timestamp (EST)": "2025-11-25T14:49:07Z"
   },
   {
-    "Zip code": "28269",
-    "City": "Charlotte",
-    "ChapterLeaderName": "Cady Norman and Sophia Palos",
-    "ChapterName": "Lake Norman Charyer",
-    "Timestamp (EST)": "2026-08-25T16:51:49Z"
+    "Zip code": "17225",
+    "City": "Greencastle",
+    "ChapterLeaderName": "Elayna Hamm",
+    "ChapterName": "Franklin County High School Democrats",
+    "Timestamp (EST)": "2025-11-25T14:45:22Z"
   },
   {
     "Zip code": "93304",
@@ -2065,11 +2065,32 @@
     "Timestamp (EST)": "2025-11-25T15:23:26Z"
   },
   {
+    "Zip code": "48827",
+    "City": "Eaton Rapids",
+    "ChapterLeaderName": "Shane Fowler",
+    "ChapterName": "Eaton County High School Democrats ",
+    "Timestamp (EST)": "2025-11-25T16:01:35Z"
+  },
+  {
     "Zip code": "48374",
     "City": "Novi",
     "ChapterLeaderName": "Nikki Rohmetra ",
     "ChapterName": "City of Novi Chapter ",
     "Timestamp (EST)": "2025-11-28T03:14:34Z"
+  },
+  {
+    "Zip code": "96720",
+    "City": "Hilo",
+    "ChapterLeaderName": "Perseas Vanebo",
+    "ChapterName": "Big Island HSDA",
+    "Timestamp (EST)": "2025-11-30T23:00:24Z"
+  },
+  {
+    "Zip code": "N/A",
+    "City": "N/A",
+    "ChapterLeaderName": "N/A",
+    "ChapterName": "N/A",
+    "Timestamp (EST)": "2025-12-22T20:44:11Z"
   },
   {
     "Zip code": "37122",
@@ -2079,18 +2100,11 @@
     "Timestamp (EST)": "2025-12-01T00:09:36Z"
   },
   {
-    "Zip code": "48827",
-    "City": "Eaton Rapids",
-    "ChapterLeaderName": "Shane Fowler",
-    "ChapterName": "Eaton County High School Democrats ",
-    "Timestamp (EST)": "2025-11-25T16:01:35Z"
-  },
-  {
-    "Zip code": "96720",
-    "City": "Hilo",
-    "ChapterLeaderName": "Perseas Vanebo",
-    "ChapterName": "Big Island HSDA",
-    "Timestamp (EST)": "2025-11-30T23:00:24Z"
+    "Zip code": "30736",
+    "City": "Ringgold",
+    "ChapterLeaderName": "Kaitlyn Sullivan",
+    "ChapterName": "Young Democrats of America at Heritage High School",
+    "Timestamp (EST)": "2025-12-03T17:07:41Z"
   },
   {
     "Zip code": "19139",
@@ -2104,28 +2118,7 @@
     "City": "N/A",
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
-    "Timestamp (EST)": "2025-12-22T20:44:11Z"
-  },
-  {
-    "Zip code": "N/A",
-    "City": "N/A",
-    "ChapterLeaderName": "N/A",
-    "ChapterName": "N/A",
     "Timestamp (EST)": "2025-12-04T19:30:16Z"
-  },
-  {
-    "Zip code": "30736",
-    "City": "Ringgold",
-    "ChapterLeaderName": "Kaitlyn Sullivan",
-    "ChapterName": "Young Democrats of America at Heritage High School",
-    "Timestamp (EST)": "2025-12-03T17:07:41Z"
-  },
-  {
-    "Zip code": "44646",
-    "City": "Massillon",
-    "ChapterLeaderName": "Ethan Tonni",
-    "ChapterName": "Jackson High School Democrats",
-    "Timestamp (EST)": "2025-12-05T18:45:45Z"
   },
   {
     "Zip code": "61073",
@@ -2135,18 +2128,18 @@
     "Timestamp (EST)": "2025-12-05T21:24:19Z"
   },
   {
+    "Zip code": "44646",
+    "City": "Massillon",
+    "ChapterLeaderName": "Ethan Tonni",
+    "ChapterName": "Jackson High School Democrats",
+    "Timestamp (EST)": "2025-12-05T18:45:45Z"
+  },
+  {
     "Zip code": "68510",
     "City": "Lincoln",
     "ChapterLeaderName": "Mattie Peavy",
     "ChapterName": "Lincoln East Young Democrats ",
     "Timestamp (EST)": "2025-12-08T01:12:03Z"
-  },
-  {
-    "Zip code": "98275",
-    "City": "Mukilteo",
-    "ChapterLeaderName": "Erin Eo",
-    "ChapterName": "Sno-King Democrats",
-    "Timestamp (EST)": "2025-12-11T08:08:19Z"
   },
   {
     "Zip code": "02143",
@@ -2163,18 +2156,18 @@
     "Timestamp (EST)": "2025-12-09T21:13:12Z"
   },
   {
-    "Zip code": "N/A",
-    "City": "N/A",
-    "ChapterLeaderName": "N/A",
-    "ChapterName": "N/A",
-    "Timestamp (EST)": "2026-07-18T20:36:41Z"
+    "Zip code": "98275",
+    "City": "Mukilteo",
+    "ChapterLeaderName": "Erin Eo",
+    "ChapterName": "Sno-King Democrats",
+    "Timestamp (EST)": "2025-12-11T08:08:19Z"
   },
   {
     "Zip code": "N/A",
     "City": "N/A",
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
-    "Timestamp (EST)": "2025-12-19T20:35:21Z"
+    "Timestamp (EST)": "2026-07-18T20:36:41Z"
   },
   {
     "Zip code": "21207",
@@ -2198,11 +2191,11 @@
     "Timestamp (EST)": "2025-12-19T14:46:09Z"
   },
   {
-    "Zip code": "02452",
-    "City": "Waltham",
-    "ChapterLeaderName": "Jonah Rabinovitch",
-    "ChapterName": "Gann Academy",
-    "Timestamp (EST)": "2025-12-21T02:51:58Z"
+    "Zip code": "N/A",
+    "City": "N/A",
+    "ChapterLeaderName": "N/A",
+    "ChapterName": "N/A",
+    "Timestamp (EST)": "2025-12-19T20:35:21Z"
   },
   {
     "Zip code": "40059",
@@ -2212,18 +2205,25 @@
     "Timestamp (EST)": "2025-12-21T04:06:07Z"
   },
   {
-    "Zip code": "60490",
-    "City": "Bolingbrook",
-    "ChapterLeaderName": "Anoushka Rangan",
-    "ChapterName": "Will County High School Democrats",
-    "Timestamp (EST)": "2025-12-26T21:02:59Z"
-  },
-  {
     "Zip code": "33558",
     "City": "Lutz",
     "ChapterLeaderName": "Kaushik Katta",
     "ChapterName": "Tampa Chapter ",
     "Timestamp (EST)": "2025-12-21T05:17:46Z"
+  },
+  {
+    "Zip code": "02452",
+    "City": "Waltham",
+    "ChapterLeaderName": "Jonah Rabinovitch",
+    "ChapterName": "Gann Academy",
+    "Timestamp (EST)": "2025-12-21T02:51:58Z"
+  },
+  {
+    "Zip code": "60490",
+    "City": "Bolingbrook",
+    "ChapterLeaderName": "Anoushka Rangan",
+    "ChapterName": "Will County High School Democrats",
+    "Timestamp (EST)": "2025-12-26T21:02:59Z"
   },
   {
     "Zip code": "Arlington",
@@ -2237,13 +2237,6 @@
     "City": "N/A",
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
-    "Timestamp (EST)": "2026-01-01T22:57:11Z"
-  },
-  {
-    "Zip code": "N/A",
-    "City": "N/A",
-    "ChapterLeaderName": "N/A",
-    "ChapterName": "N/A",
     "Timestamp (EST)": "2026-01-01T23:03:35Z"
   },
   {
@@ -2251,7 +2244,28 @@
     "City": "N/A",
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
+    "Timestamp (EST)": "2026-01-01T22:57:11Z"
+  },
+  {
+    "Zip code": "N/A",
+    "City": "N/A",
+    "ChapterLeaderName": "N/A",
+    "ChapterName": "N/A",
     "Timestamp (EST)": "2026-01-01T23:07:27Z"
+  },
+  {
+    "Zip code": "N/A",
+    "City": "N/A",
+    "ChapterLeaderName": "N/A",
+    "ChapterName": "N/A",
+    "Timestamp (EST)": "2026-01-01T23:05:35Z"
+  },
+  {
+    "Zip code": "N/A",
+    "City": "N/A",
+    "ChapterLeaderName": "N/A",
+    "ChapterName": "N/A",
+    "Timestamp (EST)": "2026-01-01T23:10:34Z"
   },
   {
     "Zip code": "N/A",
@@ -2272,14 +2286,7 @@
     "City": "N/A",
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
-    "Timestamp (EST)": "2026-01-01T23:05:35Z"
-  },
-  {
-    "Zip code": "N/A",
-    "City": "N/A",
-    "ChapterLeaderName": "N/A",
-    "ChapterName": "N/A",
-    "Timestamp (EST)": "2026-01-01T23:10:34Z"
+    "Timestamp (EST)": "2026-01-01T23:12:24Z"
   },
   {
     "Zip code": "N/A",
@@ -2291,9 +2298,9 @@
   {
     "Zip code": "N/A",
     "City": "N/A",
-    "ChapterLeaderName": "N/A",
-    "ChapterName": "N/A",
-    "Timestamp (EST)": "2026-01-01T23:12:24Z"
+    "ChapterLeaderName": "Tyler Lee",
+    "ChapterName": "Fairfax High School Democrats",
+    "Timestamp (EST)": "2026-01-01T23:13:19Z"
   },
   {
     "Zip code": "N/A",
@@ -2305,37 +2312,9 @@
   {
     "Zip code": "N/A",
     "City": "N/A",
-    "ChapterLeaderName": "Tyler Lee",
-    "ChapterName": "Fairfax High School Democrats",
-    "Timestamp (EST)": "2026-01-01T23:13:19Z"
-  },
-  {
-    "Zip code": "N/A",
-    "City": "N/A",
     "ChapterLeaderName": "Ari Kastello \t",
     "ChapterName": "St. Anne's-Belfield High School Democrats ",
     "Timestamp (EST)": "2026-01-01T23:15:31Z"
-  },
-  {
-    "Zip code": "N/A",
-    "City": "N/A",
-    "ChapterLeaderName": "Cade McNair",
-    "ChapterName": "Woodson High School Democrats",
-    "Timestamp (EST)": "2026-01-01T23:19:27Z"
-  },
-  {
-    "Zip code": "22901",
-    "City": "Charlottesville",
-    "ChapterLeaderName": "Penelope",
-    "ChapterName": "Charlottesville High School Young Democrats",
-    "Timestamp (EST)": "2026-01-12T21:16:36Z"
-  },
-  {
-    "Zip code": "95820",
-    "City": "Sacramento",
-    "ChapterLeaderName": "Owen Naqica",
-    "ChapterName": "Sacramento County High School Democrats",
-    "Timestamp (EST)": "2026-01-13T17:21:50Z"
   },
   {
     "Zip code": "30034",
@@ -2345,11 +2324,11 @@
     "Timestamp (EST)": "2026-01-02T22:23:44Z"
   },
   {
-    "Zip code": "01062",
-    "City": "Florence",
-    "ChapterLeaderName": "Zac Hartley ",
-    "ChapterName": "Northampton High School ",
-    "Timestamp (EST)": "2026-01-07T23:58:34Z"
+    "Zip code": "N/A",
+    "City": "N/A",
+    "ChapterLeaderName": "Cade McNair",
+    "ChapterName": "Woodson High School Democrats",
+    "Timestamp (EST)": "2026-01-01T23:19:27Z"
   },
   {
     "Zip code": "08816",
@@ -2359,11 +2338,46 @@
     "Timestamp (EST)": "2026-01-04T23:55:54Z"
   },
   {
+    "Zip code": "01062",
+    "City": "Florence",
+    "ChapterLeaderName": "Zac Hartley ",
+    "ChapterName": "Northampton High School ",
+    "Timestamp (EST)": "2026-01-07T23:58:34Z"
+  },
+  {
+    "Zip code": "22901",
+    "City": "Charlottesville",
+    "ChapterLeaderName": "Penelope",
+    "ChapterName": "Charlottesville High School Young Democrats",
+    "Timestamp (EST)": "2026-01-12T21:16:36Z"
+  },
+  {
+    "Zip code": "N/A",
+    "City": "N/A",
+    "ChapterLeaderName": "N/A",
+    "ChapterName": "N/A",
+    "Timestamp (EST)": "2026-01-20T16:30:51Z"
+  },
+  {
     "Zip code": "29466",
     "City": "Mount Pleasant",
     "ChapterLeaderName": "Charlie Bader, Kaeyln Danato, Eva Degroot",
     "ChapterName": "Young Democrats Society ",
     "Timestamp (EST)": "2026-01-23T13:12:07Z"
+  },
+  {
+    "Zip code": "95820",
+    "City": "Sacramento",
+    "ChapterLeaderName": "Owen Naqica",
+    "ChapterName": "Sacramento County High School Democrats",
+    "Timestamp (EST)": "2026-01-13T17:21:50Z"
+  },
+  {
+    "Zip code": "90292",
+    "City": "Marina Del Rey",
+    "ChapterLeaderName": "Elias Fotis",
+    "ChapterName": "Venice High School HSDA",
+    "Timestamp (EST)": "2026-01-25T02:25:16Z"
   },
   {
     "Zip code": "46037",
@@ -2373,11 +2387,11 @@
     "Timestamp (EST)": "2026-01-26T19:14:51Z"
   },
   {
-    "Zip code": "90292",
-    "City": "Marina Del Rey",
-    "ChapterLeaderName": "Elias Fotis",
-    "ChapterName": "Venice High School HSDA",
-    "Timestamp (EST)": "2026-01-25T02:25:16Z"
+    "Zip code": "N/A",
+    "City": "N/A",
+    "ChapterLeaderName": "N/A",
+    "ChapterName": "N/A",
+    "Timestamp (EST)": "2026-02-05T23:30:11Z"
   },
   {
     "Zip code": "46240",
@@ -2391,14 +2405,14 @@
     "City": "N/A",
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
-    "Timestamp (EST)": "2026-02-05T23:30:11Z"
+    "Timestamp (EST)": "2026-02-05T04:00:26Z"
   },
   {
     "Zip code": "N/A",
-    "City": "N/A",
-    "ChapterLeaderName": "N/A",
-    "ChapterName": "N/A",
-    "Timestamp (EST)": "2026-02-05T04:00:26Z"
+    "City": "Chicago",
+    "ChapterLeaderName": "Maggie Larson",
+    "ChapterName": "Northside College Prep Democrats",
+    "Timestamp (EST)": "2026-02-05T23:24:56Z"
   },
   {
     "Zip code": "N/A",
@@ -2412,14 +2426,7 @@
     "City": "N/A",
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
-    "Timestamp (EST)": "2026-01-20T16:30:51Z"
-  },
-  {
-    "Zip code": "N/A",
-    "City": "Chicago",
-    "ChapterLeaderName": "Maggie Larson",
-    "ChapterName": "Northside College Prep Democrats",
-    "Timestamp (EST)": "2026-02-05T23:24:56Z"
+    "Timestamp (EST)": "2026-02-05T23:28:37Z"
   },
   {
     "Zip code": "N/A",
@@ -2436,11 +2443,11 @@
     "Timestamp (EST)": "2026-02-05T23:27:20Z"
   },
   {
-    "Zip code": "N/A",
-    "City": "N/A",
-    "ChapterLeaderName": "N/A",
-    "ChapterName": "N/A",
-    "Timestamp (EST)": "2026-02-05T23:28:37Z"
+    "Zip code": "38002",
+    "City": "Arlington",
+    "ChapterLeaderName": "Jamarcus Jeffries",
+    "ChapterName": "Bolton Highschool Democrats",
+    "Timestamp (EST)": "2026-02-10T02:07:38Z"
   },
   {
     "Zip code": "N/A",
@@ -2464,13 +2471,6 @@
     "Timestamp (EST)": "2026-05-06T22:07:03Z"
   },
   {
-    "Zip code": "38002",
-    "City": "Arlington",
-    "ChapterLeaderName": "Jamarcus Jeffries",
-    "ChapterName": "Bolton Highschool Democrats",
-    "Timestamp (EST)": "2026-02-10T02:07:38Z"
-  },
-  {
     "Zip code": "40503",
     "City": "Lexington",
     "ChapterLeaderName": "Ezra Anglin",
@@ -2485,18 +2485,18 @@
     "Timestamp (EST)": "2026-02-16T19:40:36Z"
   },
   {
+    "Zip code": "N/A",
+    "City": "N/A",
+    "ChapterLeaderName": "N/A",
+    "ChapterName": "N/A",
+    "Timestamp (EST)": "2026-02-19T16:12:35Z"
+  },
+  {
     "Zip code": "55720",
     "City": "Cloquet",
     "ChapterLeaderName": "Liam Reeves",
     "ChapterName": "Carlton County High School Democrats",
     "Timestamp (EST)": "2026-02-16T00:01:20Z"
-  },
-  {
-    "Zip code": "78201",
-    "City": "San Antonio",
-    "ChapterLeaderName": "Stanley Casillas",
-    "ChapterName": "Bexar County High-School Democrats ",
-    "Timestamp (EST)": "2026-02-18T19:22:01Z"
   },
   {
     "Zip code": "29405",
@@ -2506,18 +2506,11 @@
     "Timestamp (EST)": "2026-02-19T02:52:08Z"
   },
   {
-    "Zip code": "N/A",
-    "City": "N/A",
-    "ChapterLeaderName": "N/A",
-    "ChapterName": "N/A",
-    "Timestamp (EST)": "2026-02-19T16:12:35Z"
-  },
-  {
-    "Zip code": "98502",
-    "City": "Olympia",
-    "ChapterLeaderName": "Donovan Jojola",
-    "ChapterName": "Thurston High School Democrats",
-    "Timestamp (EST)": "2026-02-24T20:59:01Z"
+    "Zip code": "78201",
+    "City": "San Antonio",
+    "ChapterLeaderName": "Stanley Casillas",
+    "ChapterName": "Bexar County High-School Democrats ",
+    "Timestamp (EST)": "2026-02-18T19:22:01Z"
   },
   {
     "Zip code": "02903",
@@ -2527,11 +2520,18 @@
     "Timestamp (EST)": "2026-02-20T01:38:26Z"
   },
   {
-    "Zip code": "41091",
-    "City": "Union",
-    "ChapterLeaderName": "Shaant Goodrum",
-    "ChapterName": "Ryle Democrats",
-    "Timestamp (EST)": "2026-02-26T15:24:27Z"
+    "Zip code": "N/A",
+    "City": "N/A",
+    "ChapterLeaderName": "N/A",
+    "ChapterName": "N/A",
+    "Timestamp (EST)": "2026-03-01T00:37:51Z"
+  },
+  {
+    "Zip code": "98502",
+    "City": "Olympia",
+    "ChapterLeaderName": "Donovan Jojola",
+    "ChapterName": "Thurston High School Democrats",
+    "Timestamp (EST)": "2026-02-24T20:59:01Z"
   },
   {
     "Zip code": "37362",
@@ -2541,11 +2541,11 @@
     "Timestamp (EST)": "2026-02-22T18:26:21Z"
   },
   {
-    "Zip code": "60169",
-    "City": "Hoffman Estates",
-    "ChapterLeaderName": "Vihaan Thakkar",
-    "ChapterName": "High School Democrats of Northwestern Cook County",
-    "Timestamp (EST)": "2026-03-06T01:59:56Z"
+    "Zip code": "41091",
+    "City": "Union",
+    "ChapterLeaderName": "Shaant Goodrum",
+    "ChapterName": "Ryle Democrats",
+    "Timestamp (EST)": "2026-02-26T15:24:27Z"
   },
   {
     "Zip code": "27410",
@@ -2555,25 +2555,18 @@
     "Timestamp (EST)": "2026-03-02T15:11:01Z"
   },
   {
-    "Zip code": "72583",
-    "City": "Viola",
-    "ChapterLeaderName": "Nichole Miller",
-    "ChapterName": "Viola High School",
-    "Timestamp (EST)": "2026-03-13T13:14:58Z"
-  },
-  {
-    "Zip code": "N/A",
-    "City": "N/A",
-    "ChapterLeaderName": "N/A",
-    "ChapterName": "N/A",
-    "Timestamp (EST)": "2026-03-01T00:37:51Z"
-  },
-  {
     "Zip code": "N/A",
     "City": "N/A",
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
     "Timestamp (EST)": "2026-03-07T00:00:18Z"
+  },
+  {
+    "Zip code": "60169",
+    "City": "Hoffman Estates",
+    "ChapterLeaderName": "Vihaan Thakkar",
+    "ChapterName": "High School Democrats of Northwestern Cook County",
+    "Timestamp (EST)": "2026-03-06T01:59:56Z"
   },
   {
     "Zip code": "11228",
@@ -2583,11 +2576,11 @@
     "Timestamp (EST)": "2026-05-06T21:46:27Z"
   },
   {
-    "Zip code": "27526",
-    "City": "Fuquay Varina",
-    "ChapterLeaderName": "Tucker Crocker",
-    "ChapterName": "Fuquay-Varina High School Democrats",
-    "Timestamp (EST)": "2026-03-18T09:40:42Z"
+    "Zip code": "72583",
+    "City": "Viola",
+    "ChapterLeaderName": "Nichole Miller",
+    "ChapterName": "Viola High School",
+    "Timestamp (EST)": "2026-03-13T13:14:58Z"
   },
   {
     "Zip code": "74075",
@@ -2602,6 +2595,13 @@
     "ChapterLeaderName": "Solomon T. Moore",
     "ChapterName": "Central Alabama High School Democrats of America (CAHSDA)",
     "Timestamp (EST)": "2026-03-14T04:56:06Z"
+  },
+  {
+    "Zip code": "27526",
+    "City": "Fuquay Varina",
+    "ChapterLeaderName": "Tucker Crocker",
+    "ChapterName": "Fuquay-Varina High School Democrats",
+    "Timestamp (EST)": "2026-03-18T09:40:42Z"
   },
   {
     "Zip code": "06029-2200",
@@ -2632,11 +2632,11 @@
     "Timestamp (EST)": "2026-07-29T14:07:23Z"
   },
   {
-    "Zip code": "92673",
-    "City": "San Clemente",
-    "ChapterLeaderName": "Chloe Cadotte",
-    "ChapterName": "South OC Dems",
-    "Timestamp (EST)": "2026-04-05T17:56:57Z"
+    "Zip code": "21230",
+    "City": "Baltimore",
+    "ChapterLeaderName": "Benjamin H. Grimaldi",
+    "ChapterName": "Baltimore City High School Democrats",
+    "Timestamp (EST)": "2026-10-05T01:56:53Z"
   },
   {
     "Zip code": "15241",
@@ -2646,18 +2646,18 @@
     "Timestamp (EST)": "2026-04-05T22:37:17Z"
   },
   {
+    "Zip code": "92673",
+    "City": "San Clemente",
+    "ChapterLeaderName": "Chloe Cadotte",
+    "ChapterName": "South OC Dems",
+    "Timestamp (EST)": "2026-04-05T17:56:57Z"
+  },
+  {
     "Zip code": "78003",
     "City": "Bandera",
     "ChapterLeaderName": "Brielynn Gaddy",
     "ChapterName": "Bandera HSDA",
     "Timestamp (EST)": "2026-04-29T16:51:31Z"
-  },
-  {
-    "Zip code": "21230",
-    "City": "Baltimore",
-    "ChapterLeaderName": "Benjamin H. Grimaldi",
-    "ChapterName": "Baltimore City High School Democrats",
-    "Timestamp (EST)": "2026-10-05T01:56:53Z"
   },
   {
     "Zip code": "44120",
@@ -2674,32 +2674,11 @@
     "Timestamp (EST)": "2026-04-22T17:29:47Z"
   },
   {
-    "Zip code": "78664",
-    "City": "Round Rock",
-    "ChapterLeaderName": "Masyn Harrell",
-    "ChapterName": "HSDA",
-    "Timestamp (EST)": "2026-05-04T18:20:17Z"
-  },
-  {
     "Zip code": "80220",
     "City": "Denver",
     "ChapterLeaderName": "Bridgett McManus",
     "ChapterName": "Denver High School Democrats",
     "Timestamp (EST)": "2026-04-24T02:22:03Z"
-  },
-  {
-    "Zip code": "50269",
-    "City": "Whitten",
-    "ChapterLeaderName": "Caden Flanagan",
-    "ChapterName": "Grundy-Hardin County High School Democrats",
-    "Timestamp (EST)": "2026-05-06T03:05:15Z"
-  },
-  {
-    "Zip code": "30134",
-    "City": "Douglasville",
-    "ChapterLeaderName": "Esther Sagay",
-    "ChapterName": "Douglas County ",
-    "Timestamp (EST)": "2026-05-18T00:27:32Z"
   },
   {
     "Zip code": "84883",
@@ -2709,11 +2688,25 @@
     "Timestamp (EST)": "2026-04-25T01:00:49Z"
   },
   {
-    "Zip code": "33647",
-    "City": "Tampa",
-    "ChapterLeaderName": "Gia Brahmbhatt",
-    "ChapterName": "Blue Horizion",
-    "Timestamp (EST)": "2026-05-19T14:34:05Z"
+    "Zip code": "50269",
+    "City": "Whitten",
+    "ChapterLeaderName": "Caden Flanagan",
+    "ChapterName": "Grundy-Hardin County High School Democrats",
+    "Timestamp (EST)": "2026-05-06T03:05:15Z"
+  },
+  {
+    "Zip code": "78664",
+    "City": "Round Rock",
+    "ChapterLeaderName": "Masyn Harrell",
+    "ChapterName": "HSDA",
+    "Timestamp (EST)": "2026-05-04T18:20:17Z"
+  },
+  {
+    "Zip code": "30134",
+    "City": "Douglasville",
+    "ChapterLeaderName": "Esther Sagay",
+    "ChapterName": "Douglas County ",
+    "Timestamp (EST)": "2026-05-18T00:27:32Z"
   },
   {
     "Zip code": "08852",
@@ -2723,25 +2716,11 @@
     "Timestamp (EST)": "2026-09-30T21:19:53Z"
   },
   {
-    "Zip code": "49201",
-    "City": "Jackson",
-    "ChapterLeaderName": "Mason Jordan",
-    "ChapterName": "Jackson County Chapter",
-    "Timestamp (EST)": "2026-05-24T04:40:39Z"
-  },
-  {
-    "Zip code": "97520",
-    "City": "Ashland",
-    "ChapterLeaderName": "Grace Snyder",
-    "ChapterName": "Ashland High School Democrats of America",
-    "Timestamp (EST)": "2026-05-31T19:20:49Z"
-  },
-  {
-    "Zip code": "19073",
-    "City": "Newtown Square",
-    "ChapterLeaderName": "Elyza Moore",
-    "ChapterName": "Marple Newotnw High School",
-    "Timestamp (EST)": "2026-05-28T17:57:42Z"
+    "Zip code": "33647",
+    "City": "Tampa",
+    "ChapterLeaderName": "Gia Brahmbhatt",
+    "ChapterName": "Blue Horizion",
+    "Timestamp (EST)": "2026-05-19T14:34:05Z"
   },
   {
     "Zip code": "86322",
@@ -2751,6 +2730,20 @@
     "Timestamp (EST)": "2026-05-19T22:42:46Z"
   },
   {
+    "Zip code": "49201",
+    "City": "Jackson",
+    "ChapterLeaderName": "Mason Jordan",
+    "ChapterName": "Jackson County Chapter",
+    "Timestamp (EST)": "2026-05-24T04:40:39Z"
+  },
+  {
+    "Zip code": "19073",
+    "City": "Newtown Square",
+    "ChapterLeaderName": "Elyza Moore",
+    "ChapterName": "Marple Newotnw High School",
+    "Timestamp (EST)": "2026-05-28T17:57:42Z"
+  },
+  {
     "Zip code": "21403",
     "City": "Annapolis",
     "ChapterLeaderName": "Victor Szabo",
@@ -2758,11 +2751,25 @@
     "Timestamp (EST)": "2026-06-03T23:34:47Z"
   },
   {
+    "Zip code": "97520",
+    "City": "Ashland",
+    "ChapterLeaderName": "Grace Snyder",
+    "ChapterName": "Ashland High School Democrats of America",
+    "Timestamp (EST)": "2026-05-31T19:20:49Z"
+  },
+  {
     "Zip code": "N/A",
     "City": "Grand Rapids",
     "ChapterLeaderName": "Lily Meade",
     "ChapterName": "Grand Rapids Jr. Progressives",
     "Timestamp (EST)": "2026-06-14T16:28:12Z"
+  },
+  {
+    "Zip code": "21044",
+    "City": "Columbia",
+    "ChapterLeaderName": "Grace Castleberry & Sebastion Bonilla ",
+    "ChapterName": "Atholton Young Democrats ",
+    "Timestamp (EST)": "2026-07-26T21:39:35Z"
   },
   {
     "Zip code": "71106",
@@ -2779,25 +2786,11 @@
     "Timestamp (EST)": "2026-09-02T01:20:01Z"
   },
   {
-    "Zip code": "21044",
-    "City": "Columbia",
-    "ChapterLeaderName": "Grace Castleberry & Sebastion Bonilla ",
-    "ChapterName": "Atholton Young Democrats ",
-    "Timestamp (EST)": "2026-07-26T21:39:35Z"
-  },
-  {
     "Zip code": "46260",
     "City": "Indianapolis",
     "ChapterLeaderName": "Aminata Ly",
     "ChapterName": "Pike HSDA",
     "Timestamp (EST)": "2026-06-21T06:05:53Z"
-  },
-  {
-    "Zip code": "93648",
-    "City": "Parlier",
-    "ChapterLeaderName": "Jose Zavala",
-    "ChapterName": "Parlier High School Democrats",
-    "Timestamp (EST)": "2026-06-18T13:42:46Z"
   },
   {
     "Zip code": "94708",
@@ -2807,11 +2800,11 @@
     "Timestamp (EST)": "2026-06-23T00:12:57Z"
   },
   {
-    "Zip code": "93021",
-    "City": "Moorpark ",
-    "ChapterLeaderName": "Eva Hand",
-    "ChapterName": "Moorpark College High School Democrats ",
-    "Timestamp (EST)": "2026-06-25T19:41:00Z"
+    "Zip code": "93648",
+    "City": "Parlier",
+    "ChapterLeaderName": "Jose Zavala",
+    "ChapterName": "Parlier High School Democrats",
+    "Timestamp (EST)": "2026-06-18T13:42:46Z"
   },
   {
     "Zip code": "8816",
@@ -2821,18 +2814,18 @@
     "Timestamp (EST)": "2026-06-24T21:19:37Z"
   },
   {
+    "Zip code": "93021",
+    "City": "Moorpark ",
+    "ChapterLeaderName": "Eva Hand",
+    "ChapterName": "Moorpark College High School Democrats ",
+    "Timestamp (EST)": "2026-06-25T19:41:00Z"
+  },
+  {
     "Zip code": "75075",
     "City": "Plano",
     "ChapterLeaderName": "Amelia Elliott",
     "ChapterName": "Plano High School Democrats of America",
     "Timestamp (EST)": "2026-06-28T15:21:02Z"
-  },
-  {
-    "Zip code": "54650",
-    "City": "Onalaska",
-    "ChapterLeaderName": "Saanvi Muduganti ",
-    "ChapterName": "Onalaska Chapter ",
-    "Timestamp (EST)": "2026-07-27T16:09:53Z"
   },
   {
     "Zip code": "42718",
@@ -2849,6 +2842,20 @@
     "Timestamp (EST)": "2026-07-10T01:02:25Z"
   },
   {
+    "Zip code": "54650",
+    "City": "Onalaska",
+    "ChapterLeaderName": "Saanvi Muduganti ",
+    "ChapterName": "Onalaska Chapter ",
+    "Timestamp (EST)": "2026-07-27T16:09:53Z"
+  },
+  {
+    "Zip code": "44023",
+    "City": "Chagrin Falls",
+    "ChapterLeaderName": "Reagan VanFossen",
+    "ChapterName": "Geauga County High School Democrats",
+    "Timestamp (EST)": "2026-08-16T14:34:33Z"
+  },
+  {
     "Zip code": "75035",
     "City": "Frisco",
     "ChapterLeaderName": "Apoorva Vinnakota",
@@ -2863,11 +2870,11 @@
     "Timestamp (EST)": "2026-07-13T23:02:21Z"
   },
   {
-    "Zip code": "08835",
-    "City": "Manville",
-    "ChapterLeaderName": "Michael Jimenez",
-    "ChapterName": "Manville High School Democrats",
-    "Timestamp (EST)": "2026-07-15T05:01:50Z"
+    "Zip code": "43207",
+    "City": "Columbus",
+    "ChapterLeaderName": "Channing Panmaneevong",
+    "ChapterName": "Central Ohio High School Democrats",
+    "Timestamp (EST)": "2026-07-20T09:58:00Z"
   },
   {
     "Zip code": "51531",
@@ -2884,11 +2891,11 @@
     "Timestamp (EST)": "2026-07-20T04:20:28Z"
   },
   {
-    "Zip code": "43207",
-    "City": "Columbus",
-    "ChapterLeaderName": "Channing Panmaneevong",
-    "ChapterName": "Central Ohio High School Democrats",
-    "Timestamp (EST)": "2026-07-20T09:58:00Z"
+    "Zip code": "08835",
+    "City": "Manville",
+    "ChapterLeaderName": "Michael Jimenez",
+    "ChapterName": "Manville High School Democrats",
+    "Timestamp (EST)": "2026-07-15T05:01:50Z"
   },
   {
     "Zip code": "30233",
@@ -2912,18 +2919,18 @@
     "Timestamp (EST)": "2026-07-24T18:41:29Z"
   },
   {
-    "Zip code": "60564",
-    "City": "Naperville",
-    "ChapterLeaderName": "Sushreeya Mishra",
-    "ChapterName": "Naperville High School Democrats",
-    "Timestamp (EST)": "2026-07-26T14:31:58Z"
-  },
-  {
     "Zip code": "90703",
     "City": "Cerritos",
     "ChapterLeaderName": "Audrey Kim",
     "ChapterName": "Southeast Los Angeles County Chapter",
     "Timestamp (EST)": "2026-07-26T00:27:58Z"
+  },
+  {
+    "Zip code": "60564",
+    "City": "Naperville",
+    "ChapterLeaderName": "Sushreeya Mishra",
+    "ChapterName": "Naperville High School Democrats",
+    "Timestamp (EST)": "2026-07-26T14:31:58Z"
   },
   {
     "Zip code": "95129",
@@ -2938,6 +2945,13 @@
     "ChapterLeaderName": "N/A",
     "ChapterName": "N/A",
     "Timestamp (EST)": "2026-07-26T22:26:35Z"
+  },
+  {
+    "Zip code": "02148",
+    "City": "Malden",
+    "ChapterLeaderName": "Wongel Yohannes",
+    "ChapterName": "Malden High Democracy ",
+    "Timestamp (EST)": "2026-07-30T23:32:51Z"
   },
   {
     "Zip code": "91766",
@@ -2968,25 +2982,18 @@
     "Timestamp (EST)": "2026-08-02T09:46:51Z"
   },
   {
-    "Zip code": "70126-3015",
-    "City": "New Orleans",
-    "ChapterLeaderName": "Xavier Moultrie ",
-    "ChapterName": "New Orleans High School Democrats ",
-    "Timestamp (EST)": "2026-08-04T21:06:49Z"
-  },
-  {
-    "Zip code": "02148",
-    "City": "Malden",
-    "ChapterLeaderName": "Wongel Yohannes",
-    "ChapterName": "Malden High Democracy ",
-    "Timestamp (EST)": "2026-07-30T23:32:51Z"
-  },
-  {
     "Zip code": "10460",
     "City": "Bronx",
     "ChapterLeaderName": "Shatha Almontaser",
     "ChapterName": "Archimedes Academy High School Democrats of America.",
     "Timestamp (EST)": "2026-08-06T00:14:48Z"
+  },
+  {
+    "Zip code": "70126-3015",
+    "City": "New Orleans",
+    "ChapterLeaderName": "Xavier Moultrie ",
+    "ChapterName": "New Orleans High School Democrats ",
+    "Timestamp (EST)": "2026-08-04T21:06:49Z"
   },
   {
     "Zip code": "94404",
@@ -2996,6 +3003,13 @@
     "Timestamp (EST)": "2026-08-05T19:40:25Z"
   },
   {
+    "Zip code": "94960",
+    "City": "San Anselmo",
+    "ChapterLeaderName": "Hailey Chapman",
+    "ChapterName": "Archie Williams High School",
+    "Timestamp (EST)": "2026-08-15T18:05:25Z"
+  },
+  {
     "Zip code": "34242",
     "City": "Sarasota",
     "ChapterLeaderName": "Nathaniel Loretan",
@@ -3003,25 +3017,11 @@
     "Timestamp (EST)": "2026-08-13T16:08:43Z"
   },
   {
-    "Zip code": "44023",
-    "City": "Chagrin Falls",
-    "ChapterLeaderName": "Reagan VanFossen",
-    "ChapterName": "Geauga County High School Democrats",
-    "Timestamp (EST)": "2026-08-16T14:34:33Z"
-  },
-  {
     "Zip code": "46131",
     "City": "Franklin",
     "ChapterLeaderName": "Autumn Pollitt",
     "ChapterName": "Johnson County High School Democrats",
     "Timestamp (EST)": "2026-08-16T20:46:31Z"
-  },
-  {
-    "Zip code": "94960",
-    "City": "San Anselmo",
-    "ChapterLeaderName": "Hailey Chapman",
-    "ChapterName": "Archie Williams High School",
-    "Timestamp (EST)": "2026-08-15T18:05:25Z"
   },
   {
     "Zip code": "N/A",
@@ -3059,11 +3059,11 @@
     "Timestamp (EST)": "2026-10-04T22:34:31Z"
   },
   {
-    "Zip code": "22033",
-    "City": "Fairfax",
-    "ChapterLeaderName": "Ananya Bhattacharjee",
-    "ChapterName": "Chantilly High School Young Democrats",
-    "Timestamp (EST)": "2026-08-26T21:46:29Z"
+    "Zip code": "03833",
+    "City": "Exeter",
+    "ChapterLeaderName": "Aslan Bilimer",
+    "ChapterName": "Phillips Exeter Academy Democratic Club",
+    "Timestamp (EST)": "2026-08-31T17:55:42Z"
   },
   {
     "Zip code": "90290",
@@ -3073,11 +3073,11 @@
     "Timestamp (EST)": "2026-08-23T21:49:42Z"
   },
   {
-    "Zip code": "03833",
-    "City": "Exeter",
-    "ChapterLeaderName": "Aslan Bilimer",
-    "ChapterName": "Phillips Exeter Academy Democratic Club",
-    "Timestamp (EST)": "2026-08-31T17:55:42Z"
+    "Zip code": "22304",
+    "City": "Alexandria",
+    "ChapterLeaderName": "Hannah Martin",
+    "ChapterName": "St. Stephens & St. Agnes School High School Democrats ",
+    "Timestamp (EST)": "2026-08-30T18:36:39Z"
   },
   {
     "Zip code": "50588",
@@ -3087,11 +3087,11 @@
     "Timestamp (EST)": "2026-08-31T19:47:24Z"
   },
   {
-    "Zip code": "22304",
-    "City": "Alexandria",
-    "ChapterLeaderName": "Hannah Martin",
-    "ChapterName": "St. Stephens & St. Agnes School High School Democrats ",
-    "Timestamp (EST)": "2026-08-30T18:36:39Z"
+    "Zip code": "22033",
+    "City": "Fairfax",
+    "ChapterLeaderName": "Ananya Bhattacharjee",
+    "ChapterName": "Chantilly High School Young Democrats",
+    "Timestamp (EST)": "2026-08-26T21:46:29Z"
   },
   {
     "Zip code": "93110",
@@ -3099,6 +3099,20 @@
     "ChapterLeaderName": "Emily Smith",
     "ChapterName": "San Marcos High School Democrats of America",
     "Timestamp (EST)": "2026-09-03T22:22:47Z"
+  },
+  {
+    "Zip code": "60069",
+    "City": "Lincolnshire",
+    "ChapterLeaderName": "Lewis King",
+    "ChapterName": "Adlai E. Stevenson High School Dems",
+    "Timestamp (EST)": "2026-09-03T12:13:28Z"
+  },
+  {
+    "Zip code": "40475",
+    "City": "Richmond",
+    "ChapterLeaderName": "NA",
+    "ChapterName": "Madison Central High School",
+    "Timestamp (EST)": "2026-09-04T14:34:39Z"
   },
   {
     "Zip code": "22304",
@@ -3115,18 +3129,11 @@
     "Timestamp (EST)": "2026-09-08T15:42:09Z"
   },
   {
-    "Zip code": "40475",
-    "City": "Richmond",
-    "ChapterLeaderName": "NA",
-    "ChapterName": "Madison Central High School",
-    "Timestamp (EST)": "2026-09-04T14:34:39Z"
-  },
-  {
-    "Zip code": "60069",
-    "City": "Lincolnshire",
-    "ChapterLeaderName": "Lewis King",
-    "ChapterName": "Adlai E. Stevenson High School Dems",
-    "Timestamp (EST)": "2026-09-03T12:13:28Z"
+    "Zip code": "N/A",
+    "City": "N/A",
+    "ChapterLeaderName": "N/A",
+    "ChapterName": "N/A",
+    "Timestamp (EST)": "2026-09-12T19:25:06Z"
   },
   {
     "Zip code": "20814",
@@ -3138,9 +3145,9 @@
   {
     "Zip code": "N/A",
     "City": "N/A",
-    "ChapterLeaderName": "N/A",
-    "ChapterName": "N/A",
-    "Timestamp (EST)": "2026-09-12T19:25:06Z"
+    "ChapterLeaderName": "Luke Jankowski",
+    "ChapterName": "High School Democrats of Northern Kentucky",
+    "Timestamp (EST)": "2026-09-15T23:20:33Z"
   },
   {
     "Zip code": "97520",
@@ -3157,13 +3164,6 @@
     "Timestamp (EST)": "2026-09-12T04:53:37Z"
   },
   {
-    "Zip code": "N/A",
-    "City": "N/A",
-    "ChapterLeaderName": "Luke Jankowski",
-    "ChapterName": "High School Democrats of Northern Kentucky",
-    "Timestamp (EST)": "2026-09-15T23:20:33Z"
-  },
-  {
     "Zip code": "32751",
     "City": "Maitland",
     "ChapterLeaderName": "Kai Aldarondo-Jeffries",
@@ -3171,18 +3171,18 @@
     "Timestamp (EST)": "2026-09-15T23:35:21Z"
   },
   {
-    "Zip code": "80238",
-    "City": "Denver",
-    "ChapterLeaderName": "Maeve Hynes",
-    "ChapterName": "Northeast Denver",
-    "Timestamp (EST)": "2026-09-16T03:23:50Z"
-  },
-  {
     "Zip code": "N/A",
     "City": "Lawrence",
     "ChapterLeaderName": "Alice Lang",
     "ChapterName": "Free State Democrats ",
     "Timestamp (EST)": "2026-09-15T23:31:51Z"
+  },
+  {
+    "Zip code": "80238",
+    "City": "Denver",
+    "ChapterLeaderName": "Maeve Hynes",
+    "ChapterName": "Northeast Denver",
+    "Timestamp (EST)": "2026-09-16T03:23:50Z"
   },
   {
     "Zip code": "42240",
@@ -3199,13 +3199,6 @@
     "Timestamp (EST)": "2026-09-20T17:21:04Z"
   },
   {
-    "Zip code": "43147",
-    "City": "Pickerington",
-    "ChapterLeaderName": "Wyatt Garn",
-    "ChapterName": "HSDA: Pickerington",
-    "Timestamp (EST)": "2026-10-03T21:49:16Z"
-  },
-  {
     "Zip code": "40475",
     "City": "Richmond",
     "ChapterLeaderName": "Kate Whitlock",
@@ -3220,32 +3213,11 @@
     "Timestamp (EST)": "2026-09-21T16:48:32Z"
   },
   {
-    "Zip code": "36111",
-    "City": "Montgomery",
-    "ChapterLeaderName": "Caroline Tyynismaa",
-    "ChapterName": "Montgomery County High School Democrats",
-    "Timestamp (EST)": "2026-09-22T23:50:14Z"
-  },
-  {
-    "Zip code": "40601",
-    "City": "Frankfort",
-    "ChapterLeaderName": "Brenna Lovins",
-    "ChapterName": "Franklin County High School Young Democrats ",
-    "Timestamp (EST)": "2026-09-28T16:37:13Z"
-  },
-  {
-    "Zip code": "08824",
-    "City": "Kendall Park",
-    "ChapterLeaderName": "Saanya Chugh",
-    "ChapterName": "South Brunswick HSDA",
-    "Timestamp (EST)": "2026-12-09T01:15:58Z"
-  },
-  {
-    "Zip code": "61761",
-    "City": "Bloomington",
-    "ChapterLeaderName": "Rishabhakrishna Narendranath/Madelyn Brown",
-    "ChapterName": "Ironmen HSDA",
-    "Timestamp (EST)": "2026-09-29T18:42:01Z"
+    "Zip code": "43147",
+    "City": "Pickerington",
+    "ChapterLeaderName": "Wyatt Garn",
+    "ChapterName": "HSDA: Pickerington",
+    "Timestamp (EST)": "2026-10-03T21:49:16Z"
   },
   {
     "Zip code": "23185",
@@ -3255,11 +3227,32 @@
     "Timestamp (EST)": "2026-09-25T03:19:37Z"
   },
   {
+    "Zip code": "08824",
+    "City": "Kendall Park",
+    "ChapterLeaderName": "Saanya Chugh",
+    "ChapterName": "South Brunswick HSDA",
+    "Timestamp (EST)": "2026-12-09T01:15:58Z"
+  },
+  {
     "Zip code": "80111",
     "City": "englewood",
     "ChapterLeaderName": "Emme Schlueter",
     "ChapterName": "Aurora",
     "Timestamp (EST)": "2026-09-29T03:40:16Z"
+  },
+  {
+    "Zip code": "61761",
+    "City": "Bloomington",
+    "ChapterLeaderName": "Rishabhakrishna Narendranath/Madelyn Brown",
+    "ChapterName": "Ironmen HSDA",
+    "Timestamp (EST)": "2026-09-29T18:42:01Z"
+  },
+  {
+    "Zip code": "40601",
+    "City": "Frankfort",
+    "ChapterLeaderName": "Brenna Lovins",
+    "ChapterName": "Franklin County High School Young Democrats ",
+    "Timestamp (EST)": "2026-09-28T16:37:13Z"
   },
   {
     "Zip code": "42025",
@@ -3276,13 +3269,6 @@
     "Timestamp (EST)": "2026-10-03T00:11:14Z"
   },
   {
-    "Zip code": "78749",
-    "City": "Austin",
-    "ChapterLeaderName": "Lorenzo Avila",
-    "ChapterName": "Young Democrats of Bowie High School",
-    "Timestamp (EST)": "2026-11-07T00:26:02Z"
-  },
-  {
     "Zip code": "43015",
     "City": "Delaware",
     "ChapterLeaderName": "Luis Pesantes",
@@ -3290,11 +3276,18 @@
     "Timestamp (EST)": "2026-10-04T13:19:13Z"
   },
   {
-    "Zip code": "50263",
-    "City": "Waukee",
-    "ChapterLeaderName": "Preet Shukla",
-    "ChapterName": "Waukee High School Democrats of America",
-    "Timestamp (EST)": "2026-10-04T20:31:20Z"
+    "Zip code": "36111",
+    "City": "Montgomery",
+    "ChapterLeaderName": "Caroline Tyynismaa",
+    "ChapterName": "Montgomery County High School Democrats",
+    "Timestamp (EST)": "2026-09-22T23:50:14Z"
+  },
+  {
+    "Zip code": "78749",
+    "City": "Austin",
+    "ChapterLeaderName": "Lorenzo Avila",
+    "ChapterName": "Young Democrats of Bowie High School",
+    "Timestamp (EST)": "2026-11-07T00:26:02Z"
   },
   {
     "Zip code": "20814",
@@ -3302,6 +3295,13 @@
     "ChapterLeaderName": "Nathan Thomas",
     "ChapterName": "Bethesda-Chevy Chase Progressives Club",
     "Timestamp (EST)": "2026-10-21T03:11:32Z"
+  },
+  {
+    "Zip code": "50263",
+    "City": "Waukee",
+    "ChapterLeaderName": "Preet Shukla",
+    "ChapterName": "Waukee High School Democrats of America",
+    "Timestamp (EST)": "2026-10-04T20:31:20Z"
   },
   {
     "Zip code": "42141",
@@ -3318,18 +3318,18 @@
     "Timestamp (EST)": "2026-10-30T15:15:46Z"
   },
   {
-    "Zip code": "40157",
-    "City": "Payneville",
-    "ChapterLeaderName": "Stella Dowden",
-    "ChapterName": "Meade Co. Teen Democrats ",
-    "Timestamp (EST)": "2026-10-31T17:03:37Z"
-  },
-  {
     "Zip code": "27278",
     "City": "Hillsborough ",
     "ChapterLeaderName": "Henry Casey",
     "ChapterName": "Cedar Ridge High School Young Democrats",
     "Timestamp (EST)": "2026-10-31T03:29:29Z"
+  },
+  {
+    "Zip code": "40157",
+    "City": "Payneville",
+    "ChapterLeaderName": "Stella Dowden",
+    "ChapterName": "Meade Co. Teen Democrats ",
+    "Timestamp (EST)": "2026-10-31T17:03:37Z"
   },
   {
     "Zip code": "N/A",
@@ -3346,13 +3346,6 @@
     "Timestamp (EST)": "2026-11-13T15:40:35Z"
   },
   {
-    "Zip code": "29325",
-    "City": "Clinton",
-    "ChapterLeaderName": "Hank Lanford",
-    "ChapterName": "Lauren's County High School Democrats of America",
-    "Timestamp (EST)": "2026-11-21T18:21:57Z"
-  },
-  {
     "Zip code": "30184",
     "City": "White",
     "ChapterLeaderName": "Kyler Brewster ",
@@ -3367,25 +3360,25 @@
     "Timestamp (EST)": "2026-11-16T15:48:57Z"
   },
   {
-    "Zip code": "42220",
-    "City": "Elkton ",
-    "ChapterLeaderName": "Jordan Glass",
-    "ChapterName": "Todd County High School Democrats",
-    "Timestamp (EST)": "2026-11-25T22:50:13Z"
-  },
-  {
-    "Zip code": "41102",
-    "City": "Ashland ",
-    "ChapterLeaderName": "Kate Boblett",
-    "ChapterName": "Boyd County High School High School Democrats of America ",
-    "Timestamp (EST)": "2026-12-02T12:03:11Z"
-  },
-  {
     "Zip code": "60503",
     "City": "Aurora",
     "ChapterLeaderName": "Louis Campfield",
     "ChapterName": "High School Democrats of SD308",
     "Timestamp (EST)": "2026-11-29T22:54:04Z"
+  },
+  {
+    "Zip code": "29325",
+    "City": "Clinton",
+    "ChapterLeaderName": "Hank Lanford",
+    "ChapterName": "Lauren's County High School Democrats of America",
+    "Timestamp (EST)": "2026-11-21T18:21:57Z"
+  },
+  {
+    "Zip code": "42220",
+    "City": "Elkton ",
+    "ChapterLeaderName": "Jordan Glass",
+    "ChapterName": "Todd County High School Democrats",
+    "Timestamp (EST)": "2026-11-25T22:50:13Z"
   },
   {
     "Zip code": "08831",
@@ -3402,10 +3395,17 @@
     "Timestamp (EST)": "2026-12-08T17:11:13Z"
   },
   {
-    "Zip code": "N/A",
-    "City": "N/A",
-    "ChapterLeaderName": "N/A",
-    "ChapterName": "N/A",
+    "Zip code": "18074-9549",
+    "City": "Perkiomenville",
+    "ChapterLeaderName": "Anna John",
+    "ChapterName": "Montgomery County Highschool Democrats",
     "Timestamp (EST)": "2026-12-06T23:18:43Z"
+  },
+  {
+    "Zip code": "41102",
+    "City": "Ashland ",
+    "ChapterLeaderName": "Kate Boblett",
+    "ChapterName": "Boyd County High School High School Democrats of America ",
+    "Timestamp (EST)": "2026-12-02T12:03:11Z"
   }
 ]
